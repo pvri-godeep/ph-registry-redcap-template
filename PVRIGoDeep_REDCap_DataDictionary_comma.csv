@@ -1,0 +1,314 @@
+﻿"Variable / Field Name","Form Name","Section Header","Field Type","Field Label","Choices, Calculations, OR Slider Labels","Field Note","Text Validation Type OR Show Slider Number","Text Validation Min","Text Validation Max",Identifier?,"Branching Logic (Show field only if...)","Required Field?","Custom Alignment","Question Number (surveys only)","Matrix Group Name","Matrix Ranking?","Field Annotation"
+recordid,biometric_data,,text,"Record ID",,,,,,,,,,,,,
+pvri_template_version,biometric_data,,text,"PVRI Template Version v1.0.0 (HIDDEN FIELD, DO NOT REMOVE)",,,,,,,,,,,,," @HIDDEN @DEFAULT='v1.0.0'"
+dem_birthdate,biometric_data,,text,"Birth date",,,date_ymd,,,,,y,,,,," @HIDEBUTTON"
+dem_sex,biometric_data,,radio,"<div class=""rich-text-field-label""><p>Sex</p></div>","male, male|female, female|other, other",,,,,,,y,RH,,,,S:365873007
+dem_race,biometric_data,,radio,Ethnicity/Race,"caucasian, caucasian/white|hispanic, hispanic|black, black|asian, asian|othermixed, other/mixed race",,,,,,,,,,,,
+dem_inclusiondate,biometric_data,,text,"Date of inclusion",,"Commonly date informed consent was signed by patient",date_ymd,,,,,,,,,,
+dem_transplanted,biometric_data,,yesno,"Transplanted Lung/Heart",,,,,,,,,,,,,
+dem_transplanted_date,biometric_data,,text,"Transplantation date",,,date_ymd,,,,"[dem_transplanted] = '1'",,,,,," @HIDEBUTTON"
+dem_survival,biometric_data,,radio,"Survival status","alive, alive | deceased, deceased | ltf, lost to follow-up | unknown, unknown",,,,,,,,,,,,
+dem_deathdate,biometric_data,,text,"Date of death ",,,date_ymd,,,,"[dem_survival] = 'deceased'",,RH,,,," @HIDEBUTTON
+L81954-0"
+dem_causdeath,biometric_data,,radio,"Cause of death","heartfailure, Heart failure | cardiacdeath, Sudden cardiac death | maligdisease, Malignant disease | renalfailure, Renal failure | pulmoinfect, Pulmonary infect | respinsuff, Respiratory insufficency | sepsis, SEPSIS / MODS / SIRS / multi organ failure | transplantation, Transplantation | unknown, unknown",,,,,,"[dem_survival] = 'deceased'",,,,,,
+dem_survival_assessed,biometric_data,,text,"Date of most recent survival assessment / last contact",,,date_ymd,,,,,,,,,,
+dem_famhisto,biometric_data,"Family history ",dropdown,"Indication of PH in family history?","unknown, Family history unknown | no_history, No family history of PH | ph_history, Family history of PH",,,,,,,,,,,,
+dem_famtree,biometric_data,,yesno,"Familiy tree available ?",,,,,,,"[dem_famhisto] = 'ph_history'",,,,,,
+ph_diag_date,diagnosis_ph,,text,"Date of PH diagnosis",,"date of diagnosis confirmed via RHC",date_ymd,,,,,y,,,,,
+ph_onset,diagnosis_ph,,text,"Onset of PH (self-reported)",,"self-reported, if available",date_ymd,,,,,,,,,," @HIDEBUTTON
+L76425-8"
+ph_nice18_1,diagnosis_ph,"<div class=""rich-text-field-label""><p>Current diagnostic classification (up to three possible).<br /><span style=""font-weight: normal;"">This form should only be used for up to date diagnostic classes which currently apply to the patient.</span></p> <p><span style=""font-weight: normal;"">Obsolete or revised diagnoses should not be listed here, but instead documented in a different form 'Change in Diagnosis')</span></p></div>",dropdown,"<div class=""rich-text-field-label""><p>Diagnostic Classification <br /><span style=""font-weight: normal;"">Nice WS 2018 (Simmoneau et.al.)</span></p></div>","1, 1 PAH|1_1, --1.1 Idiopathic PAH|1_2, --1.2 Heritable PAH|1_3, --1.3 Drug- and toxin-induced PAH (table 3)|1_4, --1.4 PAH associated with:|1_4_1, ----1.4.1 Connective tissue disease|1_4_2, ----1.4.2 HIV infection|1_4_3, ----1.4.3 Portal hypertension|1_4_4, ----1.4.4 Congenital heart disease|1_4_5, ----1.4.5 Schistosomiasis|1_5, --1.5 PAH long-term responders to calcium channel blockers (table 4)|1_6, --1.6 PAH with overt features of venous/capillaries (PVOD/PCH) involvement (table 5)|1_7, --1.7 Persistent PH of the newborn syndrome|2, 2 PH due to left heart disease|2_1, --2.1 PH due to heart failure with preserved LVEF|2_2, --2.2 PH due to heart failure with reduced LVEF|2_3, --2.3 Valvular heart disease|2_4, --2.4 Congenital/acquired cardiovascular conditions leading to post-capillary PH|3, 3 PH due to lung diseases and/or hypoxia|3_1, --3.1 Obstructive lung disease|3_2, --3.2 Restrictive lung disease|3_3, --3.3 Other lung disease with mixed restrictive/obstructive pattern|3_4, --3.4 Hypoxia without lung disease|3_5, --3.5 Developmental lung disorders|4, 4 PH due to pulmonary artery obstructions (table 6)|4_1, --4.1 Chronic thromboembolic PH|4_2, --4.2 Other pulmonary artery obstructions|5, 5 PH with unclear and/or multifactorial mechanisms (table 7)|5_1, --5.1 Haematological disorders|5_2, --5.2 Systemic and metabolic disorders|5_3, --5.3 Others|5_4, --5.4 Complex congenital heart disease",,,,,,,y,,,,,
+ph_nice18_2,diagnosis_ph,,dropdown,"<div class=""rich-text-field-label""><p>Diagnostic Classification <br /><span style=""font-weight: normal;"">Nice WS 2018 (Simmoneau et.al.)</span></p></div>","1, 1 PAH|1_1, --1.1 Idiopathic PAH|1_2, --1.2 Heritable PAH|1_3, --1.3 Drug- and toxin-induced PAH (table 3)|1_4, --1.4 PAH associated with:|1_4_1, ----1.4.1 Connective tissue disease|1_4_2, ----1.4.2 HIV infection|1_4_3, ----1.4.3 Portal hypertension|1_4_4, ----1.4.4 Congenital heart disease|1_4_5, ----1.4.5 Schistosomiasis|1_5, --1.5 PAH long-term responders to calcium channel blockers (table 4)|1_6, --1.6 PAH with overt features of venous/capillaries (PVOD/PCH) involvement (table 5)|1_7, --1.7 Persistent PH of the newborn syndrome|2, 2 PH due to left heart disease|2_1, --2.1 PH due to heart failure with preserved LVEF|2_2, --2.2 PH due to heart failure with reduced LVEF|2_3, --2.3 Valvular heart disease|2_4, --2.4 Congenital/acquired cardiovascular conditions leading to post-capillary PH|3, 3 PH due to lung diseases and/or hypoxia|3_1, --3.1 Obstructive lung disease|3_2, --3.2 Restrictive lung disease|3_3, --3.3 Other lung disease with mixed restrictive/obstructive pattern|3_4, --3.4 Hypoxia without lung disease|3_5, --3.5 Developmental lung disorders|4, 4 PH due to pulmonary artery obstructions (table 6)|4_1, --4.1 Chronic thromboembolic PH|4_2, --4.2 Other pulmonary artery obstructions|5, 5 PH with unclear and/or multifactorial mechanisms (table 7)|5_1, --5.1 Haematological disorders|5_2, --5.2 Systemic and metabolic disorders|5_3, --5.3 Others|5_4, --5.4 Complex congenital heart disease",,,,,,"[ph_nice18_1] != ''",,,,,,
+ph_nice18_3,diagnosis_ph,,dropdown,"<div class=""rich-text-field-label""><p>Diagnostic Classification<br /><span style=""font-weight: normal;"">Nice WS 2018 (Simmoneau et.al.)</span></p></div>","1, 1 PAH|1_1, --1.1 Idiopathic PAH|1_2, --1.2 Heritable PAH|1_3, --1.3 Drug- and toxin-induced PAH (table 3)|1_4, --1.4 PAH associated with:|1_4_1, ----1.4.1 Connective tissue disease|1_4_2, ----1.4.2 HIV infection|1_4_3, ----1.4.3 Portal hypertension|1_4_4, ----1.4.4 Congenital heart disease|1_4_5, ----1.4.5 Schistosomiasis|1_5, --1.5 PAH long-term responders to calcium channel blockers (table 4)|1_6, --1.6 PAH with overt features of venous/capillaries (PVOD/PCH) involvement (table 5)|1_7, --1.7 Persistent PH of the newborn syndrome|2, 2 PH due to left heart disease|2_1, --2.1 PH due to heart failure with preserved LVEF|2_2, --2.2 PH due to heart failure with reduced LVEF|2_3, --2.3 Valvular heart disease|2_4, --2.4 Congenital/acquired cardiovascular conditions leading to post-capillary PH|3, 3 PH due to lung diseases and/or hypoxia|3_1, --3.1 Obstructive lung disease|3_2, --3.2 Restrictive lung disease|3_3, --3.3 Other lung disease with mixed restrictive/obstructive pattern|3_4, --3.4 Hypoxia without lung disease|3_5, --3.5 Developmental lung disorders|4, 4 PH due to pulmonary artery obstructions (table 6)|4_1, --4.1 Chronic thromboembolic PH|4_2, --4.2 Other pulmonary artery obstructions|5, 5 PH with unclear and/or multifactorial mechanisms (table 7)|5_1, --5.1 Haematological disorders|5_2, --5.2 Systemic and metabolic disorders|5_3, --5.3 Others|5_4, --5.4 Complex congenital heart disease",,,,,,"[ph_nice18_2] != ''",,,,,,
+diag_nice13,diagnosis_ph,,dropdown,"Classification by Nice 2013
+","1, 1. Pulmonary arterial hypertension|1_1, --1.1 Idiopathic PAH|1_2, --1.2 Heritable PAH|1_2_1, ----1.2.1 BMPR2|1_2_2, ----1.2.2 ALK-1, ENG, SMAD9, CAV1, KCNK3|1_2_3, ----1.2.3 Unknown|1_3, --1.3 Drug and toxin induced|1_4, --1.4 Associated with:|1_4_1, --1.4.1 Connective tissue disease|1_4_2, ----1.4.2 HIV infection|1_4_3, ----1.4.3 Portal hypertension|1_4_4, ----1.4.4 Congenital heart diseases|1_4_5, ----1.4.5 Schistosomiasis|1_, 1', 1'. Pulmonary veno-occlusive disease and/or pulmonary capillary hemangiomatosis|1__, 1'', 1''. Persistent pulmonary hypertension of the newborn (PPHN)|2, 2. Pulmonary hypertension due to left heart disease|2_1, --2.1 Left ventricular systolic dysfunction|2_2, --2.2 Left ventricular diastolic dysfunction|2_3, --2.3 Valvular disease|2_4, --2.4 Congenital/acquired left heart inflow/outflow tract obstruction and congenital cardiomyopathies|3, 3. Pulmonary hypertension due to lung diseases and/or hypoxia|3_1, --3.1 Chronic obstructive pulmonary disease|3_2, --3.2 Interstitial lung disease|3_3, --3.3 Other pulmonary diseases with mixed restrictive and obstructive pattern|3_4, --3.4 Sleep-disordered breathing|3_5, --3.5 Alveolar hypoventilation disorders|3_6, --3.6 Chronic exposure to high altitude|3_7, --3.7 Developmental lung diseases|4, 4. Chronic thromboembolic pulmonary hypertension (CTEPH)|5, 5. Pulmonary hypertension with unclear multifactorial mechanisms|5_1, --5.1 Hematologic disorders: chronic hemolytic anemia, myeloproliferative disorders, splenectomy|5_2, --5.2 Systemic disorders: sarcoidosis, pulmonary histiocytosis, lymphangioleiomyomatosis|5_3, --5.3 Metabolic disorders: glycogen storage disease,Gaucher disease, thyroid disorders|5_4, --5.4 Others: tumoral obstruction, fibrosing mediastinitis, chronic renal failure, segmental PH",,,,,,,,,,,," @HIDDEN"
+diag_dana08,diagnosis_ph,,dropdown,"Classification by Dana Point 2008","1, 1 Pulmonary arterial hypertension|1_1, 1.1 idiopathic pulmonary arterial hypertension|1_2, 1.2 heritable pulmonary hypertension|1_3, 1.3 drug- and toxin-induced pulmonary hypertension|1_4, 1.4 associated with connective tissue disease, HIV infection, portal hypertension, congenital heart disease,chronic hemolytic anemia, and schistosomiasis|1_5, 1.5 persistent pulmonary hypertension of the newborn|1_, 1' Pulmonary veno- occlusive disease or pulmonary capillary hemangiomatosis|2, 2 Pulmonary hypertension due to left-sided heart disease|3, 3 Pulmonary hypertension due to lung diseases or hypoxia|4, 4 Chronic thromboembolic pulmonary hypertension|5, 5 Pulmonary hypertension with unclear multifactorial mechanisms",,,,,,,,,,,," @HIDDEN"
+diag_any_schisto,diagnosis_ph,,calc,"Any Schistosomiasis","if([ph_nice18_1]='1_4_5' OR [ph_nice18_2]='1_4_5' OR [ph_nice18_3]='1_4_5','1','0')","Whether any Schistosomiasis diagnosis is currently selected",,,,,,,,,,," @HIDDEN"
+dsch_schisto_diag,diagnosis_ph,"Diagnosis of Schistosomiasis",yesno,"Has schistosomiasis ever been diagnosed?",,,,,,,"[diag_any_schisto] = '1'",,,,,,
+dsch_age_finfect,diagnosis_ph,,radio,"<div class=""rich-text-field-label""><p>Approximate age of first infection<br /><br /></p></div>","unknown, unknown|child, as a child (< 13yo)|teenager, as a teenager (13-19yo)|adult, as an adult (>19yo)|date, specify the approximate date",,,,,,"[diag_any_schisto] = '1'",y,,,,,
+dsch_date_finfect,diagnosis_ph,,text,"<div class=""rich-text-field-label""><p>Date of first infection</p></div>",,,date_ymd,,,,"[dsch_age_finfect] = 'date' AND [diag_any_schisto] = '1'",,,,,,
+dsch_postest,diagnosis_ph,,yesno,"Is there a positive test for schistosomiasis?",,,,,,,"[diag_any_schisto] = '1'",,,,,,
+dsch_age_postest,diagnosis_ph,,radio,"<div class=""rich-text-field-label""><p>Approximate age at the first positive test</p> <p> </p></div>","child, as a child (< 13yo)|teenager, as a teenager (13-19yo)|adult, as an adult (>19yo)|date, specify the approximate date",,,,,,"[dsch_postest] = '1' AND [diag_any_schisto] = '1'",,,,,,
+dsch_date_postest,diagnosis_ph,,text,"<div class=""rich-text-field-label""><p>Date of first positive test<br /><br /></p></div>",,,date_ymd,,,,"[dsch_age_postest] = 'date' AND [diag_any_schisto] = '1'",,,,,,
+dsch_testmetho,diagnosis_ph,,radio,"Test method of Schistosomiasis diagnosis","unknown, unknown | katokatz, kato-katz test | rectal, rectal biopsy | urinecca, urine CCA study",,,,,,"[dsch_postest] = '1' AND [diag_any_schisto] = '1'",,,,,,
+dsch_loc_schisto,diagnosis_ph,,text,"Location where schistosomiasis exposure may have occurred?",,,,,,,"[dsch_postest] = '1' AND [diag_any_schisto] = '1'",,,,,,
+dsch_exposure,diagnosis_ph,,text,"Schistosomiasis exposure duration in years",,"number of years",integer,0,100,,"[diag_any_schisto] = '1'",,,,,,
+dsch_diasso_ph,diagnosis_ph,,yesno,"Were there ever been a diagnosis associated with portal hypertension?",,,,,,,"[diag_any_schisto] = '1'",,,,,,
+dsch_date_ph,diagnosis_ph,,text,"Date of  portal hypertension associated diagnosis",,,date_ymd,,,,"[dsch_diasso_ph] = '1' AND [diag_any_schisto] = '1'",,,,,,
+dsch_act_fish,diagnosis_ph,"Activities associated with schistosomiasis",yesno,"<div class=""rich-text-field-label""><p style=""padding-left: 40px;"">Fishing</p></div>",,,,,,,"[diag_any_schisto] = '1'",,,,,,
+dsch_act_wash,diagnosis_ph,,yesno,"<div class=""rich-text-field-label""><p style=""padding-left: 40px;"">Washing</p></div>",,,,,,,"[diag_any_schisto] = '1'",,,,,,
+dsch_act_swimm,diagnosis_ph,,yesno,"<div class=""rich-text-field-label""><p style=""padding-left: 40px;"">Swimming</p></div>",,,,,,,"[diag_any_schisto] = '1'",,,,,,
+dsch_act_other,diagnosis_ph,,text,"<div class=""rich-text-field-label""><p style=""padding-left: 40px;"">Other activities</p></div>",,,,,,,"[diag_any_schisto] = '1'",,,,,,
+dsch_treat_schisto,diagnosis_ph,"Schistosomiasis treatment",yesno,"Was there any treatment for schistosomiasis?",,,,,,,"[diag_any_schisto] = '1'",,,,,,
+dsch_treat_fdrug,diagnosis_ph,,text,"What was the first drug to treat schistosomiasis?  ",,,,,,,"[dsch_treat_schisto] = '1' AND [diag_any_schisto] = '1'",,,,,,
+dsch_treat_age,diagnosis_ph,,radio,"<div class=""rich-text-field-label""><p>Approximate age at the time of treatment<br /><br /></p></div>","child, as a child (< 13yo)|teenager, as a teenager (13-19yo)|adult, as an adult (>19yo)|date, specify the approximate date",,,,,,"[dsch_treat_schisto] = '1' AND [diag_any_schisto] = '1'",,,,,,
+dsch_treat_date,diagnosis_ph,,text,"<div class=""rich-text-field-label""><p>Date when treatment began <br /><br /></p></div>",,,date_ymd,,,,"[dsch_treat_age] = 'date' AND [diag_any_schisto] = '1'",,,,,,
+dsch_con_esov,diagnosis_ph,"Conditions associated with Schistosomiasis",yesno,"Esophageal varicies",,,,,,,"[dsch_diasso_ph] = '1' AND [diag_any_schisto] = '1'",,,,,,
+dsch_con_date_esov,diagnosis_ph,,text,"Date of diagnosis of esophageal varicies",,,date_ymd,,,,"[dsch_con_esov] = '1' AND [diag_any_schisto] = '1'",,,,,,
+dsch_con_sp,diagnosis_ph,,yesno,Splenomegaly,,,,,,,"[dsch_diasso_ph] = '1' AND [diag_any_schisto] = '1'",,,,,,
+dsch_con_date_sp,diagnosis_ph,,text,"Date of diagnosis of splenomegaly",,,date_ymd,,,,"[dsch_con_sp] = '1' AND [diag_any_schisto] = '1'",,,,,,
+dsch_con_portve,diagnosis_ph,,yesno,"Dilation of the portal vein",,,,,,,"[dsch_diasso_ph] = '1' AND [diag_any_schisto] = '1'",,,,,,
+dsch_con_date_portve,diagnosis_ph,,text,"Date of diagnosis of dilation of the portal vein",,,date_ymd,,,,"[dsch_con_portve] = '1' AND [diag_any_schisto] = '1'",,,,,,
+com_chd,diagnosis_ph,"Comorbidities (historical or current)",yesno,"Coronary heart disease (CHD)",,,,,,,,,,,,,
+com_ah,diagnosis_ph,,yesno,"Arterial hypertension",,,,,,,,,,,,,
+com_vt,diagnosis_ph,,yesno,"Venous thromboembolism",,,,,,,,,,,,,
+com_dm,diagnosis_ph,,yesno,"Diabetes mellitus",,,,,,,,,,,,,
+com_td,diagnosis_ph,,yesno,"Thyroid disease",,,,,,,,,,,,,
+com_osa,diagnosis_ph,,yesno,"Obstructive sleep apnoea",,,,,,,,,,,,,
+com_atfib,diagnosis_ph,,yesno,"Atrial fibrillation",,,,,,,,,,,,,
+com_ild,diagnosis_ph,,yesno,"Parenchymal lung Parenchymal / interstitial lung disease",,,,,,,,,,,,,
+com_copd,diagnosis_ph,,yesno,COPD,,,,,,,,,,,,,
+com_asthma,diagnosis_ph,,yesno,Asthma,,,,,,,,,,,,,
+com_atflu,diagnosis_ph,,yesno,"Atrial flutter",,,,,,,,,,,,,
+com_pad,diagnosis_ph,,yesno,"Periferal artery D",,,,,,,,,,,,,
+com_cancer,diagnosis_ph,,yesno,Cancer,,,,,,,,,,,,,
+com_renfail,diagnosis_ph,,yesno,"Renal failure",,,,,,,,,,,,,
+com_carotsten,diagnosis_ph,,yesno,"Caraotid stenosis",,,,,,,,,,,,,
+com_hypopitu,diagnosis_ph,,yesno,Hypopituitarism,,,,,,,,,,,,,
+com_other,diagnosis_ph,,text,"Specification of other comorbidities",,,,,,,,,,,,,
+com_table,diagnosis_ph,,descriptive,"<div class=""rich-text-field-label""><table style=""border-collapse: collapse; width: 100%; height: 514px;"" border=""1""> <tbody> <tr style=""height: 17px;""> <td style=""width: 32.9091%; height: 17px; text-align: center;"">Comorbidities</td> <td style=""width: 32.9091%; height: 17px; text-align: center;"">Reply options</td> <td style=""width: 32.9091%; height: 17px; text-align: center;"">Date of onset</td> </tr> <tr style=""height: 17px;""> <td style=""width: 32.9091%; height: 17px;"">Coronary heart disease</td> <td style=""width: 32.9091%; height: 17px;"">{com_chd}</td> <td style=""width: 32.9091%; height: 17px;"">{com_onset_chd}</td> </tr> <tr style=""height: 17px;""> <td style=""width: 32.9091%; height: 17px;"">Arterial hypertension</td> <td style=""width: 32.9091%; height: 17px;""> <p>{com_ah}</p> </td> <td style=""width: 32.9091%; height: 17px;"">{com_onset_ah}</td> </tr> <tr style=""height: 17px;""> <td style=""width: 32.9091%; height: 17px;"">Venous thromboembolism</td> <td style=""width: 32.9091%; height: 17px;""> <p>{com_vt}</p> </td> <td style=""width: 32.9091%; height: 17px;"">{com_onset_vt}</td> </tr> <tr style=""height: 17px;""> <td style=""width: 32.9091%; height: 17px;"">Diabetes mellitus</td> <td style=""width: 32.9091%; height: 17px;"">{com_dm}</td> <td style=""width: 32.9091%; height: 17px;"">{com_onset_dm}</td> </tr> <tr style=""height: 17px;""> <td style=""width: 32.9091%; height: 17px;"">Thyroid disease</td> <td style=""width: 32.9091%; height: 17px;"">{com_td}</td> <td style=""width: 32.9091%; height: 17px;"">{com_onset_td}</td> </tr> <tr style=""height: 17px;""> <td style=""width: 32.9091%; height: 17px;"">Obstructive sleep apnoea</td> <td style=""width: 32.9091%; height: 17px;"">{com_osa}</td> <td style=""width: 32.9091%; height: 17px;"">{com_onset_osa}</td> </tr> <tr style=""height: 17px;""> <td style=""width: 32.9091%; height: 17px;"">Atrial fibrillation</td> <td style=""width: 32.9091%; height: 17px;"">{com_atfib}</td> <td style=""width: 32.9091%; height: 17px;""> <p>{com_onset_atfib}</p> </td> </tr> <tr style=""height: 38px;""> <td style=""width: 32.9091%; height: 38px;"">Parenchymal lung disease</td> <td style=""width: 32.9091%; height: 38px;"">{com_ild}</td> <td style=""width: 32.9091%; height: 38px;""> <p>{com_onset_ild}</p> </td> </tr> <tr style=""height: 38px;""> <td style=""width: 32.9091%; height: 38px;"">COPD</td> <td style=""width: 32.9091%; height: 38px;"">{com_copd}</td> <td style=""width: 32.9091%; height: 38px;""> <p>{com_onset_copd}</p> </td> </tr> <tr style=""height: 38px;""> <td style=""width: 32.9091%; height: 38px;"">Asthma</td> <td style=""width: 32.9091%; height: 38px;"">{com_asthma}</td> <td style=""width: 32.9091%; height: 38px;""> <p>{com_onset_asthma}</p> </td> </tr> <tr style=""height: 38px;""> <td style=""width: 32.9091%; height: 38px;"">Atrial flutter</td> <td style=""width: 32.9091%; height: 38px;"">{com_atflu}</td> <td style=""width: 32.9091%; height: 38px;""> <p>{com_onset_atflu}</p> </td> </tr> <tr style=""height: 38px;""> <td style=""width: 32.9091%; height: 38px;"">Periferal artery D</td> <td style=""width: 32.9091%; height: 38px;"">{com_pad}</td> <td style=""width: 32.9091%; height: 38px;""> <p>{com_onset_pad}</p> </td> </tr> <tr style=""height: 17px;""> <td style=""width: 32.9091%; height: 17px;"">Cancer</td> <td style=""width: 32.9091%; height: 17px;"">{com_cancer}</td> <td style=""width: 32.9091%; height: 17px;"">{com_onset_cancer}</td> </tr> <tr style=""height: 17px;""> <td style=""width: 32.9091%; height: 17px;"">Renal failure</td> <td style=""width: 32.9091%; height: 17px;"">{com_renfail}</td> <td style=""width: 32.9091%; height: 17px;"">{com_onset_renfail}</td> </tr> <tr style=""height: 18px;""> <td style=""width: 32.9091%; height: 18px;"">Caraotid stenosis</td> <td style=""width: 32.9091%; height: 18px;"">{com_carotsten}</td> <td style=""width: 32.9091%; height: 18px;"">{com_onset_carotsten}</td> </tr> <tr style=""height: 18px;""> <td style=""width: 32.9091%; height: 18px;"">Hypopituitarism</td> <td style=""width: 32.9091%; height: 18px;"">{com_hypopitu}</td> <td style=""width: 32.9091%; height: 18px;"">{com_onset_hypopitu}</td> </tr> <tr style=""height: 84px;""> <td style=""width: 32.9091%; height: 84px;""> <p>Other (specify)</p> </td> <td style=""width: 32.9091%; height: 84px;""> <p>{com_other}</p> </td> <td style=""width: 32.9091%; height: 84px;"">{com_onset_other}</td> </tr> </tbody> </table></div>",,,,,,,,,,,,,
+com_onset_chd,diagnosis_ph,"Comorbidities dates of onset",text,"Date coronary heart disease",,,date_ymd,,,,"[com_chd] = '1'",,,,,,
+com_onset_ah,diagnosis_ph,,text,"Date arterial hypertension",,,date_ymd,,,,"[com_ah] = '1'",,,,,,
+com_onset_vt,diagnosis_ph,,text,"Date venous thromboembolism",,,date_ymd,,,,"[com_vt] = '1'",,,,,,
+com_onset_dm,diagnosis_ph,,text,"Date diabetes mellitus",,,date_ymd,,,,"[com_dm] = '1'",,,,,,
+com_onset_td,diagnosis_ph,,text,"Date thyroid disease",,,date_ymd,,,,"[com_td] = '1'",,,,,,
+com_onset_osa,diagnosis_ph,,text,"Date obstructive sleep apnoea",,,date_ymd,,,,"[com_osa] = '1'",,,,,,
+com_onset_atfib,diagnosis_ph,,text,"Date atrial fibrillation",,,date_ymd,,,,"[com_atfib] = '1'",,,,,,
+com_onset_ild,diagnosis_ph,,text,"Date parenchymal / interstitial lung disease",,,date_ymd,,,,"[com_ild] = '1'",,,,,,
+com_onset_copd,diagnosis_ph,,text,"Date COPD",,,date_ymd,,,,"[com_copd] = '1'",,,,,,
+com_onset_asthma,diagnosis_ph,,text,"Date asthma",,,date_ymd,,,,"[com_asthma] = '1'",,,,,,
+com_onset_atflu,diagnosis_ph,,text,"Date atrial flutter",,,date_ymd,,,,"[com_atflu] = '1'",,,,,,
+com_onset_pad,diagnosis_ph,,text,"Date periferal artery D",,,date_ymd,,,,"[com_pad] = '1'",,,,,,
+com_onset_cancer,diagnosis_ph,,text,"Date cancer",,,date_ymd,,,,"[com_cancer]= ""1""",,,,,,
+com_onset_renfail,diagnosis_ph,,text,"Date renal failure",,,date_ymd,,,,"[com_renfail] = ""1""",,,,,,
+com_onset_carotsten,diagnosis_ph,,text,"Date caraotid stenosis",,,date_ymd,,,,"[com_carotsten] = '1'",,,,,,
+com_onset_hypopitu,diagnosis_ph,,text,"Date hypopituitarism",,,date_ymd,,,,"[com_hypopitu] = '1'",,,,,,
+com_onset_other,diagnosis_ph,,text,"Date other",,,date_ymd,,,,"[com_other] != ''",,,,,,
+ph_vasoreactivity,diagnosis_ph,"Vasoreactivity test",radio,"Vasoreactivity test result","0, non-responder | 1, responder | 9, not tested",,,,,,,,,,,,
+covid19_history,diagnosis_ph,"Covid 19 ",yesno,"Has SARS CoV-2 infection been previously confirmed?",,,,,,,,,,,,,
+covid19_testdate,diagnosis_ph,,text,"Date of confirmed SARS CoV-2 infection",,,date_ymd,,,,"[covid19_history] = '1'",,,,,,
+covid19_variant,diagnosis_ph,,text,"SARS CoV-2 variant",,,,,,,"[covid19_history] = '1'",,,,,,
+fu_date,visit,"<div class=""rich-text-field-label""><p>Please fill this form for every patient visit (baseline and all follow-up or intermediate visits).</p> <p>Additionally, fill other forms for each performed test or treatment during the visit. e.g. Six minute walk test, Lab, etc.</p></div>",text,"Date of visit",,,date_ymd,,,,,y,,,,,
+fu_fc,visit,,radio,"WHO, NYHA functional class
+","1, NYHA I|2, NYHA II|3, NYHA III|4, NYHA IV",,,,,,,,,,,,
+fu_height,visit,,text,"Body height",,[fu_height_unit],number,,,,,y,,,,,L8302-2
+fu_height_unit,visit,,text,"Body height unit",,,,,,,,,,,,," @DEFAULT='cm' @HIDDEN"
+fu_weight,visit,,text,"Body weight",,[fu_weight_unit],number,,,,,y,,,,,L3141-9
+fu_weight_unit,visit,,text,"Body weight unit",,,,,,,,,,,,," @DEFAULT='kg' @HIDDEN"
+fu_smoking,visit,,radio,"Smoking status","active, Active smoker|ex, Ex-smoker|never, Never-smoker",,,,,,,,,,,,S365981007
+fu_packyears,visit,,text,Packyears?,,,integer,,,,"[fu_smoking] = 'active' or [fu_smoking] = 'ex'",,,,,,S401201003
+fu_reason,visit,Hospitalization,dropdown,"Visit reason","planned, regular/planned | worsening, worsening of symptoms",,,,,,,,,,,,
+rhc_date,rhc,,text,"Date of right heart catheterization ",,,date_ymd,,,,,y,,,,,
+rhc_heartrate,rhc,,text,"Heart rate
+",,beats/min,integer,,,,,,,,,,L8867-4
+rhc_mpap,rhc,,text,"<div class=""rich-text-field-label""><p>mPAP<br /><span style=""font-weight: normal;"">Mean pulmonary arterial pressure</span></p></div>",,mm[Hg],number,,,,,,,,,,
+rhc_spap,rhc,,text,"<div class=""rich-text-field-label""><p>sPAP<br /><span style=""font-weight: normal;"">Systolic pulmonary artery pressure</span></p></div>",,mm[Hg],number,,,,,,,,,,L8440-0
+rhc_dpap,rhc,,text,"<div class=""rich-text-field-label""><p>dPAP<br /><span style=""font-weight: normal;"">Diastolic pulmonary artery pressure</span></p></div>",,mm[Hg],number,,,,,,,,,,L94123-7
+rhc_msap,rhc,,text,"<div class=""rich-text-field-label""><p>mSAP<br /><span style=""font-weight: normal;"">Mean systemic arterial pressure</span></p></div>",,mm[Hg],number,,,,,,,,,,
+rhc_ssap,rhc,,text,"<div class=""rich-text-field-label""><p>sSAP<br /><span style=""font-weight: normal;"">Systolic systemic arterial pressure</span></p></div>",,mm[Hg],number,,,,,,,,,,
+rhc_dsap,rhc,,text,"<div class=""rich-text-field-label""><p>dSAP<br /><span style=""font-weight: normal;"">Diastolic systemic arterial pressure</span></p></div>",,mm[Hg],number,,,,,,,,,,
+rhc_sao2,rhc,,text,"<div class=""rich-text-field-label""><p>Pulmonary artery blood_SO2 <br /><span style=""font-weight: normal;"">Main pulmonary artery oxygen saturation</span></p></div>",,%,number,,,,,,,,,,L8852-6
+rhc_spo2,rhc,,text,"<div class=""rich-text-field-label""><p>Peripheral saturation<br /><span style=""font-weight: normal;"">Oxygen saturation in Arterial blood by pulse oximetry - during anesthesia</span></p></div>",,%,number,,,,,,,,,,L89277-8
+rhc_pawp,rhc,"Post capillary pressure ",text,"<div class=""rich-text-field-label""><p>PAWP<br /><span style=""font-weight: normal;"">Pulmonary artery wedge pressure</span></p></div>",,mm[Hg],number,,,,,,,,,,L75994-4
+rhc_lvedp,rhc,,text,"<div class=""rich-text-field-label""><p>LVEDP<br /><span style=""font-weight: normal;"">Left ventricular end distolic blood pressure</span></p></div>",,mm[Hg],number,,,,,,,,,,L8391-5
+rhc_cvp,rhc,,text,"<div class=""rich-text-field-label""><p>CVP/ RAP<br /><span style=""font-weight: normal;"">Central venous pressure</span></p></div>",,mm[Hg],number,,,,,,,,,,L60985-9
+rhc_svr,rhc,,text,"<div class=""rich-text-field-label""><p>SVR<br /><span style=""font-weight: normal;"">Systemic vascular resistance</span></p></div>",,dyn*s/cm5,number,,,,,,,,,,L8831-0
+rhc_comethod,rhc,"PVR, PVRI, CI and CO",checkbox,"<div class=""rich-text-field-label""><p>Which method was used to measure the PVR, CI and CO ?<br /><br /></p></div>","fick, Fick | td, Thermodilution",,,,,,,,,,,,
+rhc_pvr_if,rhc,,text,"<div class=""rich-text-field-label""><p>PVR by Fick<br /><span style=""font-weight: normal;"">Pulmonary vascular resistance</span></p></div>",,dyn*s/cm5,number,,,,"[rhc_comethod(fick)] = '1'",,,,,,L8826-0
+rhc_pvr_td,rhc,,text,"<div class=""rich-text-field-label""><p>PVR by Thermodilution<br /><span style=""font-weight: normal;"">Pulmonary vascular resistance</span></p></div>",,dyn*s/cm5,number,,,,"[rhc_comethod(td)] = '1'",,,,,,L8826-0
+rhc_pvri_if,rhc,,text,"PVRI by Fick",,dyn*s/cm5,number,,,,"[rhc_comethod(fick)] = '1'",,,,,,
+rhc_pvri_td,rhc,,text,"PVRI by Thermodilution",,dyn*s/cm5,number,,,,"[rhc_comethod(td)] = '1'",,,,,,
+rhc_ci_if,rhc,,text,"<div class=""rich-text-field-label""><p>CI by Fick <br /><span style=""font-weight: normal;"">Right ventricular cardiac index <br /></span></p></div>",,"L/(min m2)",number,,,,"[rhc_comethod(fick)] = '1'",,,,,,L8760-1
+rhc_ci_td,rhc,,text,"<div class=""rich-text-field-label""><p>CI by Indicator dilution <br /><span style=""font-weight: normal;"">Right ventricular cardiac index <br /></span></p></div>",,"L/(min m2)",number,,,,"[rhc_comethod(td)] = '1'",,,,,,L8761-9
+rhc_co_if,rhc,,text,"<div class=""rich-text-field-label""><p>CO by Fick<br /><span style=""font-weight: normal;"">Cardiac output</span></p></div>",,L/min,number,,,,"[rhc_comethod(fick)] = '1'",,,,,,
+rhc_co_td,rhc,,text,"<div class=""rich-text-field-label""><p>CO by Thermodilution<br /><span style=""font-weight: normal;"">Cardiac output</span></p></div>",,L/min,number,,,,"[rhc_comethod(td)] = '1'",,,,,,
+echo_date,doppler,,text,"Date of echocardiography 
+",,,date_ymd,,,,,y,,,,,
+echo_ra_area,doppler,,text,"Right atrial area
+",,cm2,number,,,,,,,,,,L80075-5
+echo_ra_dilu,doppler,,dropdown,"Right area dilatation","none, none|mild, mild|moderate, moderate|severe, severe",,,,,,,,,,,,
+echo_la_area,doppler,,text,"Left atrial area",,"cm2 ",number,,,,,,,,,,L79974-2
+echo_la_dilu,doppler,,dropdown,"Left area dilatation","none, none|mild, mild|modetare, moderate|severe, severe",,,,,,,,,,,,
+echo_tapse,doppler,,text,"<div class=""rich-text-field-label""><p>TAPSE <br /><span style=""font-weight: normal;"">Tricuspid valve annulus excursion distance during systole</span></p></div>",,mm,number,,,,,,,,,,L77903-3
+echo_wavemax,doppler,,text,"<div class=""rich-text-field-label""><p>TDI<br /><span style=""font-weight: normal;"">Tricuspid valve annulus tissue</span></p></div>",,cm/s,number,,,,,,,,,,L79926-2
+echo_spap,doppler,,text,"<div class=""rich-text-field-label""><p>sPAP<br /><span style=""font-weight: normal;"">Right ventricular intrachamber systolic pressure</span></p></div>",,mm[Hg],number,,,,,,,,,,L82341-9
+echo_cvp,doppler,,text,"<div class=""rich-text-field-label""><p>CVP<br /><span style=""font-weight: normal;"">Central venous pressure</span></p></div>",,mm[Hg],number,,,,,,,,,,L94121-1
+echo_fac,doppler,,text,"<div class=""rich-text-field-label""><p>FAC %<br /><span style=""font-weight: normal;"">Fractional area change % of total area of right ventricle</span></p></div>",,%,number,0,100,,,,,,,,L78175-7
+echo_esa,doppler,,text,"<div class=""rich-text-field-label""><p>ESA<br /><span style=""font-weight: normal;"">End systolic area</span></p></div>",,cm2,number,,,,,,,,,,
+echo_eda,doppler,,text,"<div class=""rich-text-field-label""><p>EDA<br /><span style=""font-weight: normal;"">End diastolic area</span></p></div>",,cm2,number,,,,,,,,,,
+echo_pereff,doppler,"Pericardial effusion",yesno,"Pericardial effusion?",,,,,,,,,RH,,,,S373945007
+echo_pereff_severity,doppler,,radio,"Severity of pericardial effusion","mild, mild|moderate, moderate|severe, severe",,,,,,"[echo_pereff] = '1'",,RH,,,,
+echo_reg_tricuspid,doppler,Regurgitation,radio,"Tricuspid regurgitation","none, none|mild, mild|moderate, moderate|severe, severe",,,,,,,,,,echo_reg,,S111287006
+echol_reg_mitral,doppler,,radio,"Mitral regurgitation","none, none|mild, mild|moderate, moderate|severe, severe",,,,,,,,,,echo_reg,,S48724000
+echo_reg_aortic,doppler,,radio,"Aortic regurgitation","none, none|mild, mild|moderate, moderate|severe, severe",,,,,,,,,,echo_reg,,S60234000
+echo_reg_pulmonic,doppler,,radio,"Pulmonic regurgitation","none, none|mild, mild|moderate, moderate|severe, severe",,,,,,,,,,echo_reg,,S91434003
+ecg_date,ecg,,text,"Date of electrocardiography",,,date_ymd,,,,,y,,,,,
+ecg_sinusrythmnormal,ecg,"Heart rhythm",yesno,"Sinus rythm normal
+",,,,,,,,,,,,,S64730000
+ecg_cardi_arrhyth_ecg,ecg,,yesno,"Cardiac arrhythmia
+ ",,,,,,,,,,,,,S698247007
+ecg_atri_arrhyth_ecg,ecg,,yesno,"Atrial arrhytmia",,,,,,,"[ecg_cardi_arrhyth_ecg] = '1'",,,,,,S17366009
+ecg_atri_fibril_ecg,ecg,,yesno,"Atrial fibrillation",,,,,,,"[ecg_atri_arrhyth_ecg] = '1'",,,,,,S164889003
+ecg_atri_flut_ecg,ecg,,yesno,"Atrial flutter",,,,,,,"[ecg_atri_arrhyth_ecg] = '1'",,,,,,S5370000
+ecg_ventri_arrhyth_ecg,ecg,,yesno,"Ventricular arrhythmia",,,,,,,"[ecg_cardi_arrhyth_ecg] = '1'",,,,,,S44103008
+ecg_rvstrain,ecg,,yesno,"RV strain",,,,,,,,,,,,,
+ecg_ra_enlargement,ecg,,yesno,"Right atrial enlargement",,,,,,,,,,,,,
+ecg_rbbb,ecg,,yesno,"<div class=""rich-text-field-label""><p>RBBB<br /><span style=""font-weight: normal;"">Right bundle branch block</span></p></div>",,,,,,,,,,,,,
+cpet_date,cpet,,text,"Date of spiroergometry ",,,date_ymd,,,,,y,,,,,
+cpet_eqco2,cpet,,text,"<div class=""rich-text-field-label""><p>min EQCO2<br /><span style=""font-weight: normal;"">ventilatory equivalent for carbon dioxide</span></p></div>",,ratio,number,,,,,,,,,,L94126-0
+cpet_mop,cpet,,text,"<div class=""rich-text-field-label""><p>Maximum oxygen pulse<br /><span style=""font-weight: normal;"">VO2max / pulse max</span></p></div>",,ml/{beat},number,,,,,,,,,,L94120-3
+cpet_petco2,cpet,,text,"PETCO2
+",,mm[Hg],number,,,,,,,,,,L19891-1
+cpet_hrpeak,cpet,,text,"Heart Rate peak",,beats/min,number,,,,,,,,,,
+cpet_vo2_peak,cpet,,text,"<div class=""rich-text-field-label""><p>VO2 peak max/kg<br /><span style=""font-weight: normal;"">maximum oxygen consumption/kg</span></p></div>",,max/kg,number,,,,,,,,,,L94122-9
+cpet_vo2_peakpp,cpet,,text,"VO2 peak %pred",,%,,,,,,,,,,,
+cpet_vo2_at,cpet,,text,"VO2 AT",,%,number,,,,,,,,,,
+cpet_vco2_peak,cpet,,text,"VCO2 peak",,ml/min,number,,,,,,,,,,
+cpet_ve_peak,cpet,,text,"VE peak",,l/min,number,,,,,,,,,,
+cpet_ve_at,cpet,,text,"VE AT",,,number,,,,,,,,,,
+cpet_vevco2slope,cpet,,text,"<div class=""rich-text-field-label""><p>VE/VCO2 slope<br /><br /></p></div>",,ratio,number,,,,,,,,,,L94119-5
+cpet_mvv,cpet,,text,MVV,,%,number,,,,,,,,,,
+cpet_sbp_peak,cpet,,text,"Systolic BP peak",,,number,,,,,,,,,,
+cpet_dbp_peak,cpet,,text,"Diastolic BP peak",,,,,,,,,,,,,
+cpet_spo2_rest,cpet,,text,"SpO2 at rest",,,number,,,,,,,,,,
+cpet_spo2_peak,cpet,,text,"SpO2 peak",,,number,,,,,,,,,,
+smwt_date,six_mwt,,text,"Date of 6 minute walk test",,,date_ymd,,,,,y,,,,,
+smwt_abort,six_mwt,,yesno,"<div class=""rich-text-field-label""><p>Exercise prematurely interrupted</p></div>",,,,,,,,,,,,,
+smwt_abort_mins,six_mwt,,text,"Minutes walked before interruption",,min,integer,0,,,"[smwt_abort] = '1'",,,,,,
+smwt_distance,six_mwt,,text,"Distance walked",,[smwt_distance_unit],number,,,,,,,,,,L64098-7
+smwt_distance_unit,six_mwt,,dropdown,"Distance unit","m, m/6min | ft, ft/6min",,,,,,,y,,,,," @DEFAULT='m' @HIDDEN"
+smwt_oxygen_used,six_mwt,,yesno,"Was supplemental oxygen used?
+",,,,,,,,,,,,,
+smwt_oxygen_flow,six_mwt,,text,"Supplemental oxygen flow rate
+",,L/m,integer,,,,"[smwt_oxygen_used] = '1'",,,,,,L3151-8
+smwt_spo2_pre,six_mwt,,text,"Oxygen saturation at rest / before 6MWT",,"% at rest, before excercise",integer,50,100,,,,,,,,L59412-7
+smwt_spo2_post,six_mwt,,text,"Oxygen saturation at end of 6MWT",,"% post excercise",integer,50,100,,,,,,,,L59417-6
+smwt_borgdysp_pre,six_mwt,,text,"Borg dyspnea scale at rest / before 6MWT",,"at rest, before excercise",,,,,,,RH,,,,
+smwt_borgdysp_post,six_mwt,,text,"Borg dyspnea scale at end of 6MWT",,"post excercise",,,,,,,RH,,,,
+bga_date,bga,,text,"Date of blood collection
+",,,date_ymd,,,,,y,,,,,
+bga_pao2,bga,,text,"<div class=""rich-text-field-label""><p>paO2<br /><span style=""font-weight: normal;"">Oxygen in arterial blood</span></p></div>",,mm[Hg],number,,,,,,,,,,L2703-7
+bga_paco2,bga,,text,"<div class=""rich-text-field-label""><p>paCO2<br /><span style=""font-weight: normal;"">Carbon dioxide in arterial blood</span></p></div>",,mm[Hg],,,,,,,,,,,
+bga_supploxy_used,bga,"Supplementary oxygen",yesno,"Was supplemental oxygen used?",,,,,,,,,,,,,
+bga_supploxy_flow,bga,,text,"How much supplemental oxygen was used?",,l/min,number,,,,"[bga_supploxy_used] = '1'",,,,,,L3151-8
+lab_date,lab,,text,"Date of blood collection",,,date_ymd,,,,,y,,,,,
+lab_bnp,lab,,text,"<div class=""rich-text-field-label""><p>BNP<br /><span style=""font-weight: normal;"">Brain natriuretic peptide</span></p></div>",,pg/ml,number,,,,,,,,,,L30934-4
+lab_ntprobnp,lab,,text,"<div class=""rich-text-field-label""><p>NT-proBNP<br /><span style=""font-weight: normal;"">N-terminales pro brain natriuretic peptide</span></p></div>",,pg/ml,number,,,,,,,,,,L33762-6
+lab_ggt,lab,,text,"<div class=""rich-text-field-label""><p>GGT<br /><span style=""font-weight: normal;"">Gamma glutamyl transferase</span></p></div>",,U/L,number,,,,,,,,,,L2324-2
+lab_uric,lab,,text,"Uric acid",,umol/L,number,,,,,,,,,,L14933-6
+lab_hemoglobin,lab,,text,Hemoglobin,,g/dL,number,,,,,,,,,,L718-7
+lab_iron,lab,,text,Iron,,µmol/L,,,,,,,,,,,L14798-3
+lab_crp,lab,,text,CRP,,mg/L,number,,,,,,,,,,L1988-5
+lab_crea,lab,,text,Creatinine,,µmol/L,number,,,,,,,,,,L14682-9
+lab_alt,lab,,text,"ALT
+",,U/L,number,,,,,,,,,,L174-6
+lab_ast,lab,,text,"AST
+",,U/L,number,,,,,,,,,,L1920-8
+lab_totbil,lab,,text,"Total bilirubin",,mg/dL,,,,,,,,,,,L1975-2
+lab_sodium,lab,,text,Sodium,,mmol/L,,,,,,,,,,,L2951-2
+lab_totprot,lab,,text,"Total protein",," g/dL",number,,,,,,,,,,
+lab_albumin,lab,,text,Albumin,,g/L,number,,,,,,,,,,
+lab_inr,lab,,text,INR,,ration,number,,,,,,,,,,
+lab_wbc,lab,,text,WBC,,g/L,,,,,,,,,,,
+lab_platet,lab,,text,Platelets,,m/µL,number,,,,,,,,,,
+lab_alkphos,lab,,text,"Alk phos",,u/l,number,,,,,,,,,,
+lab_egfr,lab,,text,eGFR,,ml/min,number,,,,,,,,,,
+pft_date,pft,,text,"Date performed",,,date_ymd,,,,,y,,,,,
+pft_fev1,pft,,text,"FEV1
+",,L,number,,,,,,,,,,L:20150-9
+pft_fev1pp,pft,,text,FEV1%pred,,%,number,,,,,,,,,,
+pft_fvc,pft,,text,"<div class=""rich-text-field-label""><p>FVC<br /><span style=""font-weight: normal;"">Forced vital capacity</span></p></div>",,L,number,,,,,,,,,,L:19868-9
+pft_fvcpp,pft,,text,FVC%pred,,%,number,,,,,,,,,,
+pft_tlc,pft,,text,"<div class=""rich-text-field-label""><p>TLC<br /><span style=""font-weight: normal;"">Total lung capacity</span></p></div>",,L,number,,,,,,,,,,L:19862-2
+pft_tlc_pred,pft,,text,TLC%pred,,%,number,,,,,,,,,,
+pft_rv,pft,,text,"<div class=""rich-text-field-label""><p>RV<br /><span style=""font-weight: normal;"">Residual volume</span></p></div>",,L,number,,,,,,,,,,L:20146-7
+pft_rv_pred,pft,,text,RV%pred,,%,number,,,,,,,,,,L:94125-2
+pft_dlcova,pft,,text,"<div class=""rich-text-field-label""><p>DLCO/VA<br /><span style=""font-weight: normal;"">Diffusion capacity/alveolar volume</span></p></div>",,,number,,,,,,,,,,L:19916-6
+pft_dlco,pft,,text,"<div class=""rich-text-field-label""><p>DLCO<br /><span style=""font-weight: normal;"">Diffusion capacity</span></p></div>",,mmol/min/kPa,number,,,,,,,,,,L:19911-7
+pft_dlco_pred,pft,,text,DLCO%pred,,%,number,,,,,,,,,,
+pft_va,pft,,text,"<div class=""rich-text-field-label""><p>VA<br /><span style=""font-weight: normal;"">Alveolar volume</span></p></div>",,,number,,,,,,,,,,
+bm_date,biomaterial,,text,"Date specimen was collected",,,date_ymd,,,,,y,,,,,
+bm_specimen,biomaterial,Specimen,checkbox,"Specimen type","serum, Serum | plasma, Plasma | wholeblood, Whole blood | urine, Urine",,,,,,,,,,,,
+imag_date,imaging,"<div class=""rich-text-field-label""><p>For Echocardiography / Doppler, see separate form 'Doppler' !</p></div>",text,"Date imaging was performed",,,date_ymd,,,,,y,,,,,
+chestct_done,imaging,,yesno,"Chest CT done?",,,,,,,,,,,,,
+cmri_done,imaging,,yesno,"cMRI done?",,,,,,,,,,,,,S241620005
+cmri_heartrate,imaging,,text,"Heart rate",,beats/min,integer,,,,"[cmri_done] = '1'",,,,,,
+cmri_rvedv,imaging,"CMRI right heart side",text,"<div class=""rich-text-field-label""><p>RVEDV<br /><span style=""font-weight: normal;"">Right ventricular end diastolic volume</span></p></div>",,mL,integer,,,,"[cmri_done] = '1'",,,,,,L:8855-9
+cmri_rvesv,imaging,,text,"<div class=""rich-text-field-label""><p>RVESV<br /><span style=""font-weight: normal;"">Right ventricular end systolic volume</span></p></div>",,mL,integer,,,,"[cmri_done] = '1'",,,,,,8824-5
+cmri_rvmass,imaging,,text,"<div class=""rich-text-field-label""><p>RV mass<br /><span style=""font-weight: normal;"">Right ventricle mass measurement</span></p></div>",,g,number,,,,"[cmri_done] = '1'",,,,,,
+cmri_rvef,imaging,,text,"<div class=""rich-text-field-label""><p>RV EF<br /><span style=""font-weight: normal;"">Right ventricular ejection fraction</span></p></div>",,%,integer,,,,"[cmri_done] = '1'",,,,,,L:8818-7
+cmri_lvedv,imaging,"CMRI left heart side",text,"<div class=""rich-text-field-label""><p>LVEDV<br /><span style=""font-weight: normal;"">Left ventricular end diastolic volume</span></p></div>",,mL,integer,,,,"[cmri_done] = '1'",,,,,,8821-1
+cmri_lvesv,imaging,,text,"<div class=""rich-text-field-label""><p>LVESV<br /><span style=""font-weight: normal;"">Left ventricular end systolic volume</span></p></div>",,mL,integer,,,,"[cmri_done] = '1'",,,,,,8823-7
+cmri_lvmass,imaging,,text,"<div class=""rich-text-field-label""><p>LV mass<br /><span style=""font-weight: normal;"">Left ventricle mass measurement</span></p></div>",,g,number,,,,"[cmri_done] = '1'",,,,,,
+cmri_lvef,imaging,,text,"<div class=""rich-text-field-label""><p>LV EF<br /><span style=""font-weight: normal;"">Left ventricular ejection fraction</span></p></div>",,%,integer,,,,"[cmri_done] = '1'",,,,,,8811-2
+usschisto_done,imaging,"Questions for Schistosomiasis",yesno,"Liver ultrasound performed?",,,,,,,"[diag_any_schisto] = '1'",,,,,,
+usschisto_ppf,imaging,,yesno,"Does the test show periportal fibrosis?",,,,,,,"[usschisto_done] = '1'",,,,,,
+usschisto_lobeliver_enlarg,imaging,,yesno,"Does the test show enlargement of the left lobe or liver?
+",,,,,,,"[usschisto_done] = '1'",,,,,,
+usschisto_summary,imaging,,text,"Summary of additional results",,,,,,,"[usschisto_done] = '1'",,,,,,
+ph_drug_start,medication,,text,"Start drug treatment",,,date_ymd,,,,,y,,,,,
+ph_drug_stop,medication,,text,"Stop drug treatment",,"(leave empty if drug still in use)",date_ymd,,,,,,,,,,S:182840001
+ph_drug_subst,medication,"<div class=""rich-text-field-label""><p>PH Specific Drug Therapy<br />(please fill separate form for each medication)</p></div>",radio,"Medication substance","none, None (no PH specific treatment) | ambrisentan, Ambrisentan | amlodipine, Amlodipine | beraprost, Beraprost | bosentan, Bosentan | diltiazem, Diltiazem | felodipine, Felodipine | iloprost, Iloprost | imatinib, Imatinib | isradipine, Isradipine | lercanidipine, Lercanidipine | macitentan, Macitentan | nifedipine, Nifedipine | riociguat, Riociguat | selexipag, Selexipag | sildenafil, Sildenafil | sitaxentan, Sitaxentan | tadalafil, Tadalafil | treprostinil, Treprostinil | vardenafil, Vardenafil | verapamil, Verapamil | epoprostenol, Epoprostenol",,,,,,,y,,,,,
+ph_drug_dose,medication,,text,"Total daily dose",,,,,,,"[ph_drug_subst] != '' AND [ph_drug_subst] != 'none'",,,,,,S:398232005
+ph_drug_dose_unit,medication,,text,Unit,,,,,,,"[ph_drug_subst] != '' AND [ph_drug_subst] != 'none'",,,,,,
+ph_drug_route,medication,,radio,"Route of administration","oral, Oral|inhalation, Inhalation/Intrapulmonary|iv, I.V.|subcutaneous, Subcutaneous",,,,,,"[ph_drug_subst] != '' AND [ph_drug_subst] != 'none'",,,,,,S:18629005
+act_drug_start,anticoagulation,,text,"Start of drug prescription",,,date_ymd,,,,,y,,,,,
+act_drug_end,anticoagulation,,text,"End of drug prescription",,,date_ymd,,,,,,,,,,
+act_drug,anticoagulation,"Type of anticoagulation",radio,Medication,"B01AA04, Phenprocoumon|B01AA03, Warfarin|B01AF02, Apixaban|B01AF01, Rivaroxaban|B01AF03, Edoxaban|B01AE07, Dabigatran",,,,,,,y,,,,,
+act_inr_goal,anticoagulation,,text,"INR goal",,,integer,,,,"[act_drug] = 'B01AA04' or [act_drug] = 'B01AA03'",,,,,,L92891-1
+emph10_date,qol_emphasis10,,text,"Date questionnaire was filled",,,date_ymd,,,,,y,,,,,
+emph10_q1,qol_emphasis10,,text,"Question 1
+0 = I am not frustrated by my breathlessness
+5 = I am very frustrated by my breathlessness",,"0 - 5",number,0,5,,,,RH,,,,
+emph10_q2,qol_emphasis10,,text,"Question 2
+0 = Being breathless never interrupts my conversations
+5 = Being breathless always interrupts my conversations",,"0 - 5",number,0,5,,,,RH,,,,
+emph10_q3,qol_emphasis10,,text,"Question 3
+0 = PH does not control my life
+5 = PH completely controls my life",,"0 - 5",number,0,5,,,,RH,,,,
+emph10_q4,qol_emphasis10,,text,"Question 4
+0 = I do not need to rest during the day
+5 = I always need to rest during the day",,"0 - 5",number,0,5,,,,RH,,,,
+emph10_q5,qol_emphasis10,,text,"Question 5
+0 = I do not feel exhausted
+5 = I always feel exhausted",,"0 - 5",number,0,5,,,,RH,,,,
+emph10_q6,qol_emphasis10,,text,"Question 6
+0 = I have lots of energy
+5 = I have no energy at all",,"0 - 5",number,0,5,,,,RH,,,,
+emph10_q7,qol_emphasis10,,text,"Question 7
+0 = When I walk up one flight of stairs I am not breathless
+5 = When I walk up one flightof stairs I am very breathless",,"0 - 5",number,0,5,,,,RH,,,,
+emph10_q8,qol_emphasis10,,text,"Question 8
+0 = I am confident out in public places despite my PH
+5 = I am not confident at all in public places because of my PH",,"0 - 5",number,0,5,,,,RH,,,,
+emph10_q9,qol_emphasis10,,text,"Question 9
+0 = I am independent
+5 = I am completely dependent",,"0 - 5",number,0,5,,,,RH,,,,
+emph10_q10,qol_emphasis10,,text,"Question 10
+0 = I never feel like a burden
+5 = I always feel like a burden",,"0 - 5",number,0,5,,,,RH,,,,
+emph10_total,qol_emphasis10,,calc,"Total Score (calculated)","sum(
+ [emph10_q1], [emph10_q2],
+ [emph10_q3], [emph10_q4],
+ [emph10_q5], [emph10_q6],
+ [emph10_q7], [emph10_q8],
+ [emph10_q9],[emph10_q10])",0-50,,,,,,,RH,,,,
+ga_date,genetic_analysis,,text,"Date genetic analysis was performed",,,date_ymd,,,,,y,,,,,
+ga_bmpr2_bmpr2,genetic_analysis,"Mutation status",radio,"BMPR2 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_acvrl1_acvrl1,genetic_analysis,,radio,"ACVRL1 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_eng_eng,genetic_analysis,,radio,"ENG result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_smad1_smad1,genetic_analysis,,radio,"SMAD1 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_smad4_smad4,genetic_analysis,,radio,"SMAD4 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_smad9_smad9,genetic_analysis,,radio,"SMAD9 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_cav1_cav1,genetic_analysis,,radio,"CAV1 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_kcnk3_kcnk3,genetic_analysis,,radio,"KCNK3 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_eif2ak4_eif2ak4,genetic_analysis,,radio,"EIF2AK4 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_sox17_sox17,genetic_analysis,,radio,"SOX17 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_gdf2_gdf2,genetic_analysis,,radio,"GDF2 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_atp13a3_atp13a3,genetic_analysis,,radio,"ATP13A3 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_aqp1_aqp1,genetic_analysis,,radio,"AQP1 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_kdr_kdr,genetic_analysis,,radio,"KDR result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+ga_tbx4_tbx4,genetic_analysis,,radio,"TBX4 result","0, Negative|1, Positive|2, Not tested",,,,,,,,,,,,
+chdiag_date,change_in_diagnosis,,text,"Date of diagnosis revision/change",,,date_ymd,,,,,y,,,,,
+chdiag_old_nice18,change_in_diagnosis,,dropdown,"<div class=""rich-text-field-label""><p>Obsolete/revised diagnosis<br /><span style=""font-weight: normal;"">(does not apply to the patient anymore)</span></p> <p><span style=""font-weight: normal;"">Please don't forget to remove this obsolete diagnosis from the current list of diagnoses in [form-link:diagnosis_ph]</span></p></div>","1, 1 PAH|1_1, --1.1 Idiopathic PAH|1_2, --1.2 Heritable PAH|1_3, --1.3 Drug- and toxin-induced PAH (table 3)|1_4, --1.4 PAH associated with:|1_4_1, ----1.4.1 Connective tissue disease|1_4_2, ----1.4.2 HIV infection|1_4_3, ----1.4.3 Portal hypertension|1_4_4, ----1.4.4 Congenital heart disease|1_4_5, ----1.4.5 Schistosomiasis|1_5, --1.5 PAH long-term responders to calcium channel blockers (table 4)|1_6, --1.6 PAH with overt features of venous/capillaries (PVOD/PCH) involvement (table 5)|1_7, --1.7 Persistent PH of the newborn syndrome|2, 2 PH due to left heart disease|2_1, --2.1 PH due to heart failure with preserved LVEF|2_2, --2.2 PH due to heart failure with reduced LVEF|2_3, --2.3 Valvular heart disease|2_4, --2.4 Congenital/acquired cardiovascular conditions leading to post-capillary PH|3, 3 PH due to lung diseases and/or hypoxia|3_1, --3.1 Obstructive lung disease|3_2, --3.2 Restrictive lung disease|3_3, --3.3 Other lung disease with mixed restrictive/obstructive pattern|3_4, --3.4 Hypoxia without lung disease|3_5, --3.5 Developmental lung disorders|4, 4 PH due to pulmonary artery obstructions (table 6)|4_1, --4.1 Chronic thromboembolic PH|4_2, --4.2 Other pulmonary artery obstructions|5, 5 PH with unclear and/or multifactorial mechanisms (table 7)|5_1, --5.1 Haematological disorders|5_2, --5.2 Systemic and metabolic disorders|5_3, --5.3 Others|5_4, --5.4 Complex congenital heart disease",,,,,,,y,,,,,
+chdiag_new_nice18,change_in_diagnosis,,dropdown,"<div class=""rich-text-field-label""><p>New diagnosis<br /><span style=""font-weight: normal;"">(replacing the obsolete diagnosis above)</span></p> <p><span style=""font-weight: normal;"">Please don't forget to add this new diagnosis to the current list of diagnoses in [form-link:diagnosis_ph]</span></p></div>","1, 1 PAH|1_1, --1.1 Idiopathic PAH|1_2, --1.2 Heritable PAH|1_3, --1.3 Drug- and toxin-induced PAH (table 3)|1_4, --1.4 PAH associated with:|1_4_1, ----1.4.1 Connective tissue disease|1_4_2, ----1.4.2 HIV infection|1_4_3, ----1.4.3 Portal hypertension|1_4_4, ----1.4.4 Congenital heart disease|1_4_5, ----1.4.5 Schistosomiasis|1_5, --1.5 PAH long-term responders to calcium channel blockers (table 4)|1_6, --1.6 PAH with overt features of venous/capillaries (PVOD/PCH) involvement (table 5)|1_7, --1.7 Persistent PH of the newborn syndrome|2, 2 PH due to left heart disease|2_1, --2.1 PH due to heart failure with preserved LVEF|2_2, --2.2 PH due to heart failure with reduced LVEF|2_3, --2.3 Valvular heart disease|2_4, --2.4 Congenital/acquired cardiovascular conditions leading to post-capillary PH|3, 3 PH due to lung diseases and/or hypoxia|3_1, --3.1 Obstructive lung disease|3_2, --3.2 Restrictive lung disease|3_3, --3.3 Other lung disease with mixed restrictive/obstructive pattern|3_4, --3.4 Hypoxia without lung disease|3_5, --3.5 Developmental lung disorders|4, 4 PH due to pulmonary artery obstructions (table 6)|4_1, --4.1 Chronic thromboembolic PH|4_2, --4.2 Other pulmonary artery obstructions|5, 5 PH with unclear and/or multifactorial mechanisms (table 7)|5_1, --5.1 Haematological disorders|5_2, --5.2 Systemic and metabolic disorders|5_3, --5.3 Others|5_4, --5.4 Complex congenital heart disease",,,,,,,,,,,,
