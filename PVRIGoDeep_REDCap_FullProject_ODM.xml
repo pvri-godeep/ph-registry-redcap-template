@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<ODM xmlns="http://www.cdisc.org/ns/odm/v1.3" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:redcap="https://projectredcap.org" xsi:schemaLocation="http://www.cdisc.org/ns/odm/v1.3 schema/odm/ODM1-3-1.xsd" ODMVersion="1.3.1" FileOID="000-00-0000" FileType="Snapshot" Description="PH Registry Template v0.10" AsOfDateTime="2022-01-31T08:34:09" CreationDateTime="2022-01-31T08:34:09" SourceSystem="REDCap" SourceSystemVersion="10.9.0">
-<Study OID="Project.PHRegistryTemplateV010">
+<ODM xmlns="http://www.cdisc.org/ns/odm/v1.3" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:redcap="https://projectredcap.org" xsi:schemaLocation="http://www.cdisc.org/ns/odm/v1.3 schema/odm/ODM1-3-1.xsd" ODMVersion="1.3.1" FileOID="000-00-0000" FileType="Snapshot" Description="Test 2022-01-31" AsOfDateTime="2022-02-28T23:29:11" CreationDateTime="2022-02-28T23:29:11" SourceSystem="REDCap" SourceSystemVersion="10.9.0">
+<Study OID="Project.Test20220131">
 <GlobalVariables>
-	<StudyName>PH Registry Template v1.0.0</StudyName>
-	<StudyDescription>This file contains the metadata, events, and data for REDCap project "PH Registry Template v1.0.0".</StudyDescription>
-	<ProtocolName>PH Registry Template v1.0.0</ProtocolName>
+	<StudyName>PH Registry Template v1.1.0</StudyName>
+	<StudyDescription>This file contains the metadata, events, and data for REDCap project "PH Registry Template v1.1.0".</StudyDescription>
+	<ProtocolName>PH Registry Template v1.1.0</ProtocolName>
 	<redcap:RecordAutonumberingEnabled>1</redcap:RecordAutonumberingEnabled>
 	<redcap:CustomRecordLabel></redcap:CustomRecordLabel>
 	<redcap:SecondaryUniqueField></redcap:SecondaryUniqueField>
@@ -13,7 +13,7 @@
 	<redcap:SurveyInvitationEmailField></redcap:SurveyInvitationEmailField>
 	<redcap:Purpose>0</redcap:Purpose>
 	<redcap:PurposeOther></redcap:PurposeOther>
-	<redcap:ProjectNotes>Version 1.0.0 of the PVRI GoDeep PH Registry Template. Copyright (c) 2022 by PVRI GoDeep. See https://github.com/pvri-godeep/ph-registry-redcap-template</redcap:ProjectNotes>
+	<redcap:ProjectNotes>Version 1.1.0 of the PVRI GoDeep PH Registry Template. Copyright (c) 2022 by PVRI GoDeep. See https://github.com/pvri-godeep/ph-registry-redcap-template</redcap:ProjectNotes>
 	<redcap:MissingDataCodes></redcap:MissingDataCodes>
 	<redcap:RepeatingInstrumentsAndEvents>
 		<redcap:RepeatingInstruments>
@@ -27,9 +27,9 @@
 			<redcap:RepeatingInstrument redcap:UniqueEventName="event_1_arm_1" redcap:RepeatInstrument="lab" redcap:CustomLabel="[lab_date]"/>
 			<redcap:RepeatingInstrument redcap:UniqueEventName="event_1_arm_1" redcap:RepeatInstrument="pft" redcap:CustomLabel="[pft_date]: FVC%=[pft_fvcpp]"/>
 			<redcap:RepeatingInstrument redcap:UniqueEventName="event_1_arm_1" redcap:RepeatInstrument="biomaterial" redcap:CustomLabel="[bm_date] [bm_specimen]"/>
-			<redcap:RepeatingInstrument redcap:UniqueEventName="event_1_arm_1" redcap:RepeatInstrument="imaging" redcap:CustomLabel="[imag_date]"/>
+			<redcap:RepeatingInstrument redcap:UniqueEventName="event_1_arm_1" redcap:RepeatInstrument="imaging" redcap:CustomLabel="[img_date]"/>
 			<redcap:RepeatingInstrument redcap:UniqueEventName="event_1_arm_1" redcap:RepeatInstrument="medication" redcap:CustomLabel="[ph_drug_subst]: [ph_drug_start] - [ph_drug_stop]"/>
-			<redcap:RepeatingInstrument redcap:UniqueEventName="event_1_arm_1" redcap:RepeatInstrument="anticoagulation" redcap:CustomLabel="[act_drug]: [act_drug_start] - [act_drug_end]"/>
+			<redcap:RepeatingInstrument redcap:UniqueEventName="event_1_arm_1" redcap:RepeatInstrument="anticoagulation" redcap:CustomLabel="[act_drug]: [oth_drug_start] - [oth_drug_stop]"/>
 			<redcap:RepeatingInstrument redcap:UniqueEventName="event_1_arm_1" redcap:RepeatInstrument="qol_emphasis10" redcap:CustomLabel="[emph10_date]: [emph10_total]"/>
 			<redcap:RepeatingInstrument redcap:UniqueEventName="event_1_arm_1" redcap:RepeatInstrument="genetic_analysis" redcap:CustomLabel="[ga_date]"/>
 			<redcap:RepeatingInstrument redcap:UniqueEventName="event_1_arm_1" redcap:RepeatInstrument="change_in_diagnosis" redcap:CustomLabel="[chdiag_date] prev. [chdiag_old_nice18]"/>
@@ -39,7 +39,7 @@
 		<redcap:UserRoles role_name="test user" lock_record="0" lock_record_multiform="0" lock_record_customize="0" data_export_tool="1" data_import_tool="0" data_comparison_tool="0" data_logging="0" file_repository="0" double_data="0" user_rights="0" data_access_groups="0" graphical="1" reports="1" design="0" calendar="0" data_entry="[biometric_data,1][diagnosis_ph,1][schistosomiasis,1][visit,1][rhc,1][doppler,1][ecg,1][cpet,1][six_mwt,1][bga,1][lab,1][pft,1][biomaterial,1][imaging,1][medication,1][anticoagulation,1][qol_emphasis10,1][genetic_analysis,1][change_in_diagnosis,1]" api_export="0" api_import="0" mobile_app="0" mobile_app_download_data="0" record_create="1" record_rename="1" record_delete="0" dts="0" participants="1" data_quality_design="0" data_quality_execute="0" data_quality_resolution="1" random_setup="0" random_dashboard="0" random_perform="0" realtime_webservice_mapping="0" realtime_webservice_adjudicate="0" external_module_config=""/>
 	</redcap:UserRolesGroup>
 </GlobalVariables>
-<MetaDataVersion OID="Metadata.PHRegistryTemplateV010_2022-01-31_0834" Name="PH Registry Template v0.10" redcap:RecordIdField="recordid">
+<MetaDataVersion OID="Metadata.Test20220131_2022-02-28_2329" Name="Test 2022-01-31" redcap:RecordIdField="recordid">
 	<FormDef OID="Form.biometric_data" Name="Biometric Data" Repeating="No" redcap:FormName="biometric_data">
 		<ItemGroupRef ItemGroupOID="biometric_data.recordid" Mandatory="No"/>
 		<ItemGroupRef ItemGroupOID="biometric_data.dem_famhisto" Mandatory="No"/>
@@ -69,7 +69,7 @@
 	</FormDef>
 	<FormDef OID="Form.visit" Name="Visit" Repeating="No" redcap:FormName="visit">
 		<ItemGroupRef ItemGroupOID="visit.fu_date" Mandatory="No"/>
-		<ItemGroupRef ItemGroupOID="visit.fu_fc" Mandatory="No"/>
+		<ItemGroupRef ItemGroupOID="visit.fu_date_dxm" Mandatory="No"/>
 		<ItemGroupRef ItemGroupOID="visit.fu_reason" Mandatory="No"/>
 		<ItemGroupRef ItemGroupOID="visit.visit_complete" Mandatory="No"/>
 	</FormDef>
@@ -123,8 +123,8 @@
 		<ItemGroupRef ItemGroupOID="biomaterial.biomaterial_complete" Mandatory="No"/>
 	</FormDef>
 	<FormDef OID="Form.imaging" Name="Imaging" Repeating="No" redcap:FormName="imaging">
-		<ItemGroupRef ItemGroupOID="imaging.imag_date" Mandatory="No"/>
-		<ItemGroupRef ItemGroupOID="imaging.chestct_done" Mandatory="No"/>
+		<ItemGroupRef ItemGroupOID="imaging.img_date" Mandatory="No"/>
+		<ItemGroupRef ItemGroupOID="imaging.img_date_dxm" Mandatory="No"/>
 		<ItemGroupRef ItemGroupOID="imaging.cmri_rvedv" Mandatory="No"/>
 		<ItemGroupRef ItemGroupOID="imaging.cmri_rvesv" Mandatory="No"/>
 		<ItemGroupRef ItemGroupOID="imaging.cmri_lvedv" Mandatory="No"/>
@@ -140,7 +140,7 @@
 		<ItemGroupRef ItemGroupOID="medication.medication_complete" Mandatory="No"/>
 	</FormDef>
 	<FormDef OID="Form.anticoagulation" Name="Anticoagulation" Repeating="No" redcap:FormName="anticoagulation">
-		<ItemGroupRef ItemGroupOID="anticoagulation.act_drug_start" Mandatory="No"/>
+		<ItemGroupRef ItemGroupOID="anticoagulation.oth_drug_start" Mandatory="No"/>
 		<ItemGroupRef ItemGroupOID="anticoagulation.act_drug" Mandatory="No"/>
 		<ItemGroupRef ItemGroupOID="anticoagulation.act_inr_goal" Mandatory="No"/>
 		<ItemGroupRef ItemGroupOID="anticoagulation.anticoagulation_complete" Mandatory="No"/>
@@ -163,15 +163,19 @@
 		<ItemRef ItemOID="recordid" Mandatory="No" redcap:Variable="recordid"/>
 		<ItemRef ItemOID="pvri_template_version" Mandatory="No" redcap:Variable="pvri_template_version"/>
 		<ItemRef ItemOID="dem_birthdate" Mandatory="Yes" redcap:Variable="dem_birthdate"/>
+		<ItemRef ItemOID="dem_birthdecade" Mandatory="No" redcap:Variable="dem_birthdecade"/>
 		<ItemRef ItemOID="dem_sex" Mandatory="Yes" redcap:Variable="dem_sex"/>
 		<ItemRef ItemOID="dem_race" Mandatory="No" redcap:Variable="dem_race"/>
 		<ItemRef ItemOID="dem_inclusiondate" Mandatory="No" redcap:Variable="dem_inclusiondate"/>
 		<ItemRef ItemOID="dem_transplanted" Mandatory="No" redcap:Variable="dem_transplanted"/>
 		<ItemRef ItemOID="dem_transplanted_date" Mandatory="No" redcap:Variable="dem_transplanted_date"/>
+		<ItemRef ItemOID="dem_transplanted_dxm" Mandatory="No" redcap:Variable="dem_transplanted_dxm"/>
 		<ItemRef ItemOID="dem_survival" Mandatory="No" redcap:Variable="dem_survival"/>
 		<ItemRef ItemOID="dem_deathdate" Mandatory="No" redcap:Variable="dem_deathdate"/>
+		<ItemRef ItemOID="dem_deathdate_dxm" Mandatory="No" redcap:Variable="dem_deathdate_dxm"/>
 		<ItemRef ItemOID="dem_causdeath" Mandatory="No" redcap:Variable="dem_causdeath"/>
 		<ItemRef ItemOID="dem_survival_assessed" Mandatory="No" redcap:Variable="dem_survival_assessed"/>
+		<ItemRef ItemOID="dem_survival_assessed_dxm" Mandatory="No" redcap:Variable="dem_survival_assessed_dxm"/>
 	</ItemGroupDef>
 	<ItemGroupDef OID="biometric_data.dem_famhisto" Name="Family history " Repeating="No">
 		<ItemRef ItemOID="dem_famhisto" Mandatory="No" redcap:Variable="dem_famhisto"/>
@@ -184,7 +188,9 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="diagnosis_ph.ph_diag_date" Name="Diagnosis PH" Repeating="No">
 		<ItemRef ItemOID="ph_diag_date" Mandatory="Yes" redcap:Variable="ph_diag_date"/>
+		<ItemRef ItemOID="ph_diag_decade" Mandatory="No" redcap:Variable="ph_diag_decade"/>
 		<ItemRef ItemOID="ph_onset" Mandatory="No" redcap:Variable="ph_onset"/>
+		<ItemRef ItemOID="ph_onset_dxm" Mandatory="No" redcap:Variable="ph_onset_dxm"/>
 	</ItemGroupDef>
 	<ItemGroupDef OID="diagnosis_ph.ph_nice18_1" Name="&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;Current diagnostic classification (up to three possible).&lt;br /&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;This form should only be used for up to date diagnostic classes which currently apply to the patient.&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;Obsolete or revised diagnoses should not be listed here, but instead documented in a different form &#039;Change in Diagnosis&#039;)&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;" Repeating="No">
 		<ItemRef ItemOID="ph_nice18_1" Mandatory="Yes" redcap:Variable="ph_nice18_1"/>
@@ -288,6 +294,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="diagnosis_ph.covid19_testdate" Name="Diagnosis PH" Repeating="No">
 		<ItemRef ItemOID="covid19_testdate" Mandatory="No" redcap:Variable="covid19_testdate"/>
+		<ItemRef ItemOID="covid19_testdate_dxm" Mandatory="No" redcap:Variable="covid19_testdate_dxm"/>
 		<ItemRef ItemOID="covid19_variant" Mandatory="No" redcap:Variable="covid19_variant"/>
 	</ItemGroupDef>
 	<ItemGroupDef OID="diagnosis_ph.diagnosis_ph_complete" Name="Form Status" Repeating="No">
@@ -296,7 +303,8 @@
 	<ItemGroupDef OID="visit.fu_date" Name="&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;Please fill this form for every patient visit (baseline and all follow-up or intermediate visits).&lt;/p&gt; &lt;p&gt;Additionally, fill other forms for each performed test or treatment during the visit. e.g. Six minute walk test, Lab, etc.&lt;/p&gt;&lt;/div&gt;" Repeating="No">
 		<ItemRef ItemOID="fu_date" Mandatory="Yes" redcap:Variable="fu_date"/>
 	</ItemGroupDef>
-	<ItemGroupDef OID="visit.fu_fc" Name="Visit" Repeating="No">
+	<ItemGroupDef OID="visit.fu_date_dxm" Name="Visit" Repeating="No">
+		<ItemRef ItemOID="fu_date_dxm" Mandatory="No" redcap:Variable="fu_date_dxm"/>
 		<ItemRef ItemOID="fu_fc" Mandatory="No" redcap:Variable="fu_fc"/>
 		<ItemRef ItemOID="fu_height" Mandatory="Yes" redcap:Variable="fu_height"/>
 		<ItemRef ItemOID="fu_height_unit" Mandatory="No" redcap:Variable="fu_height_unit"/>
@@ -313,6 +321,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="rhc.rhc_date" Name="RHC" Repeating="No">
 		<ItemRef ItemOID="rhc_date" Mandatory="Yes" redcap:Variable="rhc_date"/>
+		<ItemRef ItemOID="rhc_date_dxm" Mandatory="No" redcap:Variable="rhc_date_dxm"/>
 		<ItemRef ItemOID="rhc_heartrate" Mandatory="No" redcap:Variable="rhc_heartrate"/>
 		<ItemRef ItemOID="rhc_mpap" Mandatory="No" redcap:Variable="rhc_mpap"/>
 		<ItemRef ItemOID="rhc_spap" Mandatory="No" redcap:Variable="rhc_spap"/>
@@ -350,6 +359,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="doppler.echo_date" Name="Doppler" Repeating="No">
 		<ItemRef ItemOID="echo_date" Mandatory="Yes" redcap:Variable="echo_date"/>
+		<ItemRef ItemOID="echo_date_dxm" Mandatory="No" redcap:Variable="echo_date_dxm"/>
 		<ItemRef ItemOID="echo_ra_area" Mandatory="No" redcap:Variable="echo_ra_area"/>
 		<ItemRef ItemOID="echo_ra_dilu" Mandatory="No" redcap:Variable="echo_ra_dilu"/>
 		<ItemRef ItemOID="echo_la_area" Mandatory="No" redcap:Variable="echo_la_area"/>
@@ -381,6 +391,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="ecg.ecg_date" Name="ECG" Repeating="No">
 		<ItemRef ItemOID="ecg_date" Mandatory="Yes" redcap:Variable="ecg_date"/>
+		<ItemRef ItemOID="ecg_date_dxm" Mandatory="No" redcap:Variable="ecg_date_dxm"/>
 	</ItemGroupDef>
 	<ItemGroupDef OID="ecg.ecg_sinusrythmnormal" Name="Heart rhythm" Repeating="No">
 		<ItemRef ItemOID="ecg_sinusrythmnormal" Mandatory="No" redcap:Variable="ecg_sinusrythmnormal"/>
@@ -400,6 +411,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="cpet.cpet_date" Name="CPET" Repeating="No">
 		<ItemRef ItemOID="cpet_date" Mandatory="Yes" redcap:Variable="cpet_date"/>
+		<ItemRef ItemOID="cpet_date_dxm" Mandatory="No" redcap:Variable="cpet_date_dxm"/>
 		<ItemRef ItemOID="cpet_eqco2" Mandatory="No" redcap:Variable="cpet_eqco2"/>
 		<ItemRef ItemOID="cpet_mop" Mandatory="No" redcap:Variable="cpet_mop"/>
 		<ItemRef ItemOID="cpet_petco2" Mandatory="No" redcap:Variable="cpet_petco2"/>
@@ -422,6 +434,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="six_mwt.smwt_date" Name="Six MWT" Repeating="No">
 		<ItemRef ItemOID="smwt_date" Mandatory="Yes" redcap:Variable="smwt_date"/>
+		<ItemRef ItemOID="smwt_date_dxm" Mandatory="No" redcap:Variable="smwt_date_dxm"/>
 		<ItemRef ItemOID="smwt_abort" Mandatory="No" redcap:Variable="smwt_abort"/>
 		<ItemRef ItemOID="smwt_abort_mins" Mandatory="No" redcap:Variable="smwt_abort_mins"/>
 		<ItemRef ItemOID="smwt_distance" Mandatory="No" redcap:Variable="smwt_distance"/>
@@ -438,6 +451,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="bga.bga_date" Name="BGA" Repeating="No">
 		<ItemRef ItemOID="bga_date" Mandatory="Yes" redcap:Variable="bga_date"/>
+		<ItemRef ItemOID="bga_date_dxm" Mandatory="No" redcap:Variable="bga_date_dxm"/>
 		<ItemRef ItemOID="bga_pao2" Mandatory="No" redcap:Variable="bga_pao2"/>
 		<ItemRef ItemOID="bga_paco2" Mandatory="No" redcap:Variable="bga_paco2"/>
 	</ItemGroupDef>
@@ -452,6 +466,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="lab.lab_date" Name="Lab" Repeating="No">
 		<ItemRef ItemOID="lab_date" Mandatory="Yes" redcap:Variable="lab_date"/>
+		<ItemRef ItemOID="lab_date_dxm" Mandatory="No" redcap:Variable="lab_date_dxm"/>
 		<ItemRef ItemOID="lab_bnp" Mandatory="No" redcap:Variable="lab_bnp"/>
 		<ItemRef ItemOID="lab_ntprobnp" Mandatory="No" redcap:Variable="lab_ntprobnp"/>
 		<ItemRef ItemOID="lab_ggt" Mandatory="No" redcap:Variable="lab_ggt"/>
@@ -477,6 +492,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="pft.pft_date" Name="PFT" Repeating="No">
 		<ItemRef ItemOID="pft_date" Mandatory="Yes" redcap:Variable="pft_date"/>
+		<ItemRef ItemOID="pft_date_dxm" Mandatory="No" redcap:Variable="pft_date_dxm"/>
 		<ItemRef ItemOID="pft_fev1" Mandatory="No" redcap:Variable="pft_fev1"/>
 		<ItemRef ItemOID="pft_fev1pp" Mandatory="No" redcap:Variable="pft_fev1pp"/>
 		<ItemRef ItemOID="pft_fvc" Mandatory="No" redcap:Variable="pft_fvc"/>
@@ -495,6 +511,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="biomaterial.bm_date" Name="Biomaterial" Repeating="No">
 		<ItemRef ItemOID="bm_date" Mandatory="Yes" redcap:Variable="bm_date"/>
+		<ItemRef ItemOID="bm_date_dxm" Mandatory="No" redcap:Variable="bm_date_dxm"/>
 	</ItemGroupDef>
 	<ItemGroupDef OID="biomaterial.bm_specimen___serum" Name="Specimen" Repeating="No">
 		<ItemRef ItemOID="bm_specimen___serum" Mandatory="No" redcap:Variable="bm_specimen"/>
@@ -505,10 +522,11 @@
 	<ItemGroupDef OID="biomaterial.biomaterial_complete" Name="Form Status" Repeating="No">
 		<ItemRef ItemOID="biomaterial_complete" Mandatory="No" redcap:Variable="biomaterial_complete"/>
 	</ItemGroupDef>
-	<ItemGroupDef OID="imaging.imag_date" Name="&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;For Echocardiography / Doppler, see separate form &#039;Doppler&#039; !&lt;/p&gt;&lt;/div&gt;" Repeating="No">
-		<ItemRef ItemOID="imag_date" Mandatory="Yes" redcap:Variable="imag_date"/>
+	<ItemGroupDef OID="imaging.img_date" Name="&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;For Echocardiography / Doppler, see separate form &#039;Doppler&#039; !&lt;/p&gt;&lt;/div&gt;" Repeating="No">
+		<ItemRef ItemOID="img_date" Mandatory="Yes" redcap:Variable="img_date"/>
 	</ItemGroupDef>
-	<ItemGroupDef OID="imaging.chestct_done" Name="Imaging" Repeating="No">
+	<ItemGroupDef OID="imaging.img_date_dxm" Name="Imaging" Repeating="No">
+		<ItemRef ItemOID="img_date_dxm" Mandatory="No" redcap:Variable="img_date_dxm"/>
 		<ItemRef ItemOID="chestct_done" Mandatory="No" redcap:Variable="chestct_done"/>
 		<ItemRef ItemOID="cmri_done" Mandatory="No" redcap:Variable="cmri_done"/>
 		<ItemRef ItemOID="cmri_heartrate" Mandatory="No" redcap:Variable="cmri_heartrate"/>
@@ -543,6 +561,8 @@
 	<ItemGroupDef OID="medication.ph_drug_start" Name="Medication" Repeating="No">
 		<ItemRef ItemOID="ph_drug_start" Mandatory="Yes" redcap:Variable="ph_drug_start"/>
 		<ItemRef ItemOID="ph_drug_stop" Mandatory="No" redcap:Variable="ph_drug_stop"/>
+		<ItemRef ItemOID="ph_drug_start_dxm" Mandatory="No" redcap:Variable="ph_drug_start_dxm"/>
+		<ItemRef ItemOID="ph_drug_stop_dxm" Mandatory="No" redcap:Variable="ph_drug_stop_dxm"/>
 	</ItemGroupDef>
 	<ItemGroupDef OID="medication.ph_drug_subst" Name="&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;PH Specific Drug Therapy&lt;br /&gt;(please fill separate form for each medication)&lt;/p&gt;&lt;/div&gt;" Repeating="No">
 		<ItemRef ItemOID="ph_drug_subst" Mandatory="Yes" redcap:Variable="ph_drug_subst"/>
@@ -555,9 +575,11 @@
 	<ItemGroupDef OID="medication.medication_complete" Name="Form Status" Repeating="No">
 		<ItemRef ItemOID="medication_complete" Mandatory="No" redcap:Variable="medication_complete"/>
 	</ItemGroupDef>
-	<ItemGroupDef OID="anticoagulation.act_drug_start" Name="Anticoagulation" Repeating="No">
-		<ItemRef ItemOID="act_drug_start" Mandatory="Yes" redcap:Variable="act_drug_start"/>
-		<ItemRef ItemOID="act_drug_end" Mandatory="No" redcap:Variable="act_drug_end"/>
+	<ItemGroupDef OID="anticoagulation.oth_drug_start" Name="Anticoagulation" Repeating="No">
+		<ItemRef ItemOID="oth_drug_start" Mandatory="Yes" redcap:Variable="oth_drug_start"/>
+		<ItemRef ItemOID="oth_drug_stop" Mandatory="No" redcap:Variable="oth_drug_stop"/>
+		<ItemRef ItemOID="oth_drug_start_dxm" Mandatory="No" redcap:Variable="oth_drug_start_dxm"/>
+		<ItemRef ItemOID="oth_drug_stop_dxm" Mandatory="No" redcap:Variable="oth_drug_stop_dxm"/>
 	</ItemGroupDef>
 	<ItemGroupDef OID="anticoagulation.act_drug" Name="Type of anticoagulation" Repeating="No">
 		<ItemRef ItemOID="act_drug" Mandatory="Yes" redcap:Variable="act_drug"/>
@@ -570,6 +592,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="qol_emphasis10.emph10_date" Name="QoL emPHasis-10" Repeating="No">
 		<ItemRef ItemOID="emph10_date" Mandatory="Yes" redcap:Variable="emph10_date"/>
+		<ItemRef ItemOID="emph10_date_dxm" Mandatory="No" redcap:Variable="emph10_date_dxm"/>
 		<ItemRef ItemOID="emph10_q1" Mandatory="No" redcap:Variable="emph10_q1"/>
 		<ItemRef ItemOID="emph10_q2" Mandatory="No" redcap:Variable="emph10_q2"/>
 		<ItemRef ItemOID="emph10_q3" Mandatory="No" redcap:Variable="emph10_q3"/>
@@ -587,6 +610,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="genetic_analysis.ga_date" Name="Genetic Analysis" Repeating="No">
 		<ItemRef ItemOID="ga_date" Mandatory="Yes" redcap:Variable="ga_date"/>
+		<ItemRef ItemOID="ga_date_dxm" Mandatory="No" redcap:Variable="ga_date_dxm"/>
 	</ItemGroupDef>
 	<ItemGroupDef OID="genetic_analysis.ga_bmpr2_bmpr2" Name="Mutation status" Repeating="No">
 		<ItemRef ItemOID="ga_bmpr2_bmpr2" Mandatory="No" redcap:Variable="ga_bmpr2_bmpr2"/>
@@ -612,6 +636,7 @@
 	</ItemGroupDef>
 	<ItemGroupDef OID="change_in_diagnosis.chdiag_date" Name="Change in diagnosis" Repeating="No">
 		<ItemRef ItemOID="chdiag_date" Mandatory="Yes" redcap:Variable="chdiag_date"/>
+		<ItemRef ItemOID="chdiag_date_dxm" Mandatory="No" redcap:Variable="chdiag_date_dxm"/>
 		<ItemRef ItemOID="chdiag_old_nice18" Mandatory="Yes" redcap:Variable="chdiag_old_nice18"/>
 		<ItemRef ItemOID="chdiag_new_nice18" Mandatory="No" redcap:Variable="chdiag_new_nice18"/>
 	</ItemGroupDef>
@@ -621,11 +646,14 @@
 	<ItemDef OID="recordid" Name="recordid" DataType="text" Length="999" redcap:Variable="recordid" redcap:FieldType="text">
 		<Question><TranslatedText>Record ID</TranslatedText></Question>
 	</ItemDef>
-	<ItemDef OID="pvri_template_version" Name="pvri_template_version" DataType="text" Length="999" redcap:Variable="pvri_template_version" redcap:FieldType="text" redcap:FieldAnnotation="@HIDDEN @DEFAULT=&#039;v1.0.0&#039;">
-		<Question><TranslatedText>PVRI Template Version v1.0.0 (HIDDEN FIELD, DO NOT REMOVE)</TranslatedText></Question>
+	<ItemDef OID="pvri_template_version" Name="pvri_template_version" DataType="text" Length="999" redcap:Variable="pvri_template_version" redcap:FieldType="text" redcap:FieldAnnotation="@HIDDEN @DEFAULT=&#039;v1.1.0&#039;">
+		<Question><TranslatedText>PVRI Template Version v1.1.0 (HIDDEN FIELD, DO NOT REMOVE)</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="dem_birthdate" Name="dem_birthdate" DataType="date" Length="999" redcap:Variable="dem_birthdate" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y" redcap:FieldAnnotation="@HIDEBUTTON">
 		<Question><TranslatedText>Birth date</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="dem_birthdecade" Name="dem_birthdecade" DataType="float" Length="999" redcap:Variable="dem_birthdecade" redcap:FieldType="calc" redcap:Calculation="concat(left([dem_birthdate],3),&#039;0&#039;)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Birth decade</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="dem_sex" Name="dem_sex" DataType="text" Length="6" redcap:Variable="dem_sex" redcap:FieldType="radio" redcap:RequiredField="y" redcap:CustomAlignment="RH" redcap:FieldAnnotation="S:365873007">
 		<Question><TranslatedText>Sex</TranslatedText><redcap:FormattedTranslatedText>&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;Sex&lt;/p&gt;&lt;/div&gt;</redcap:FormattedTranslatedText></Question>
@@ -645,6 +673,9 @@
 	<ItemDef OID="dem_transplanted_date" Name="dem_transplanted_date" DataType="date" Length="999" redcap:Variable="dem_transplanted_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:BranchingLogic="[dem_transplanted] = &#039;1&#039;" redcap:FieldAnnotation="@HIDEBUTTON">
 		<Question><TranslatedText>Transplantation date</TranslatedText></Question>
 	</ItemDef>
+	<ItemDef OID="dem_transplanted_dxm" Name="dem_transplanted_dxm" DataType="float" Length="999" redcap:Variable="dem_transplanted_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[dem_transplanted_date],&quot;M&quot;,true),2)" redcap:BranchingLogic="[dem_transplanted] = &#039;1&#039;" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Transplantation number of months after diagnosis</TranslatedText></Question>
+	</ItemDef>
 	<ItemDef OID="dem_survival" Name="dem_survival" DataType="text" Length="8" redcap:Variable="dem_survival" redcap:FieldType="radio">
 		<Question><TranslatedText>Survival status</TranslatedText></Question>
 		<CodeListRef CodeListOID="dem_survival.choices"/>
@@ -653,12 +684,18 @@
 L81954-0">
 		<Question><TranslatedText>Date of death </TranslatedText></Question>
 	</ItemDef>
+	<ItemDef OID="dem_deathdate_dxm" Name="dem_deathdate_dxm" DataType="float" Length="999" redcap:Variable="dem_deathdate_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[dem_deathdate],&quot;M&quot;,true),2)" redcap:BranchingLogic="[dem_survival] = &#039;deceased&#039;" redcap:CustomAlignment="RH" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Death months after diagnosis</TranslatedText></Question>
+	</ItemDef>
 	<ItemDef OID="dem_causdeath" Name="dem_causdeath" DataType="text" Length="15" redcap:Variable="dem_causdeath" redcap:FieldType="radio" redcap:BranchingLogic="[dem_survival] = &#039;deceased&#039;">
 		<Question><TranslatedText>Cause of death</TranslatedText></Question>
 		<CodeListRef CodeListOID="dem_causdeath.choices"/>
 	</ItemDef>
 	<ItemDef OID="dem_survival_assessed" Name="dem_survival_assessed" DataType="date" Length="999" redcap:Variable="dem_survival_assessed" redcap:FieldType="text" redcap:TextValidationType="date_ymd">
 		<Question><TranslatedText>Date of most recent survival assessment / last contact</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="dem_survival_assessed_dxm" Name="dem_survival_assessed_dxm" DataType="float" Length="999" redcap:Variable="dem_survival_assessed_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[dem_survival_assessed],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Last contact months after diagnosis</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="dem_famhisto" Name="dem_famhisto" DataType="text" Length="10" redcap:Variable="dem_famhisto" redcap:FieldType="select" redcap:SectionHeader="Family history ">
 		<Question><TranslatedText>Indication of PH in family history?</TranslatedText></Question>
@@ -672,12 +709,18 @@ L81954-0">
 		<Question><TranslatedText>Complete?</TranslatedText></Question>
 		<CodeListRef CodeListOID="biometric_data_complete.choices"/>
 	</ItemDef>
-	<ItemDef OID="ph_diag_date" Name="ph_diag_date" DataType="date" Length="999" redcap:Variable="ph_diag_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:FieldNote="date of diagnosis confirmed via RHC" redcap:RequiredField="y">
+	<ItemDef OID="ph_diag_date" Name="ph_diag_date" DataType="date" Length="999" redcap:Variable="ph_diag_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:FieldNote="date of earliest PH diagnosis confirmed via RHC" redcap:RequiredField="y">
 		<Question><TranslatedText>Date of PH diagnosis</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="ph_diag_decade" Name="ph_diag_decade" DataType="float" Length="999" redcap:Variable="ph_diag_decade" redcap:FieldType="calc" redcap:Calculation="concat(left([ph_diag_date],3),&#039;0&#039;)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>PH diagnosis decade</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="ph_onset" Name="ph_onset" DataType="date" Length="999" redcap:Variable="ph_onset" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:FieldNote="self-reported, if available" redcap:FieldAnnotation="@HIDEBUTTON
 L76425-8">
 		<Question><TranslatedText>Onset of PH (self-reported)</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="ph_onset_dxm" Name="ph_onset_dxm" DataType="float" Length="999" redcap:Variable="ph_onset_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[ph_onset],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>PH onset number of months relative to diagnosis</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="ph_nice18_1" Name="ph_nice18_1" DataType="text" Length="5" redcap:Variable="ph_nice18_1" redcap:FieldType="select" redcap:SectionHeader="&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;Current diagnostic classification (up to three possible).&lt;br /&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;This form should only be used for up to date diagnostic classes which currently apply to the patient.&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;Obsolete or revised diagnoses should not be listed here, but instead documented in a different form &#039;Change in Diagnosis&#039;)&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;" redcap:RequiredField="y">
 		<Question><TranslatedText>Diagnostic Classification 
@@ -943,6 +986,9 @@ Nice WS 2018 (Simmoneau et.al.)</TranslatedText><redcap:FormattedTranslatedText>
 	<ItemDef OID="covid19_testdate" Name="covid19_testdate" DataType="date" Length="999" redcap:Variable="covid19_testdate" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:BranchingLogic="[covid19_history] = &#039;1&#039;">
 		<Question><TranslatedText>Date of confirmed SARS CoV-2 infection</TranslatedText></Question>
 	</ItemDef>
+	<ItemDef OID="covid19_testdate_dxm" Name="covid19_testdate_dxm" DataType="float" Length="999" redcap:Variable="covid19_testdate_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[covid19_testdate],&quot;M&quot;,true),2)" redcap:BranchingLogic="[covid19_history] = &#039;1&#039;" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>SARS CoV-2 infection months after diagnosis</TranslatedText></Question>
+	</ItemDef>
 	<ItemDef OID="covid19_variant" Name="covid19_variant" DataType="text" Length="999" redcap:Variable="covid19_variant" redcap:FieldType="text" redcap:BranchingLogic="[covid19_history] = &#039;1&#039;">
 		<Question><TranslatedText>SARS CoV-2 variant</TranslatedText></Question>
 	</ItemDef>
@@ -952,6 +998,9 @@ Nice WS 2018 (Simmoneau et.al.)</TranslatedText><redcap:FormattedTranslatedText>
 	</ItemDef>
 	<ItemDef OID="fu_date" Name="fu_date" DataType="date" Length="999" redcap:Variable="fu_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:SectionHeader="&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;Please fill this form for every patient visit (baseline and all follow-up or intermediate visits).&lt;/p&gt; &lt;p&gt;Additionally, fill other forms for each performed test or treatment during the visit. e.g. Six minute walk test, Lab, etc.&lt;/p&gt;&lt;/div&gt;" redcap:RequiredField="y">
 		<Question><TranslatedText>Date of visit</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="fu_date_dxm" Name="fu_date_dxm" DataType="float" Length="999" redcap:Variable="fu_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[fu_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Visit months after dx</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="fu_fc" Name="fu_fc" DataType="text" Length="1" redcap:Variable="fu_fc" redcap:FieldType="radio">
 		<Question><TranslatedText>WHO, NYHA functional class
@@ -987,6 +1036,9 @@ Nice WS 2018 (Simmoneau et.al.)</TranslatedText><redcap:FormattedTranslatedText>
 	</ItemDef>
 	<ItemDef OID="rhc_date" Name="rhc_date" DataType="date" Length="999" redcap:Variable="rhc_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
 		<Question><TranslatedText>Date of right heart catheterization </TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="rhc_date_dxm" Name="rhc_date_dxm" DataType="float" Length="999" redcap:Variable="rhc_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[rhc_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>RHC months after diagnosis</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="rhc_heartrate" Name="rhc_heartrate" DataType="integer" Length="999" redcap:Variable="rhc_heartrate" redcap:FieldType="text" redcap:TextValidationType="int" redcap:FieldNote="beats/min" redcap:FieldAnnotation="L8867-4">
 		<Question><TranslatedText>Heart rate
@@ -1092,6 +1144,9 @@ Cardiac output</TranslatedText><redcap:FormattedTranslatedText>&lt;div class=&qu
 		<Question><TranslatedText>Date of echocardiography 
 </TranslatedText></Question>
 	</ItemDef>
+	<ItemDef OID="echo_date_dxm" Name="echo_date_dxm" DataType="float" Length="999" redcap:Variable="echo_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[echo_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Doppler months after diagnosis</TranslatedText></Question>
+	</ItemDef>
 	<ItemDef OID="echo_ra_area" Name="echo_ra_area" DataType="float" Length="999" SignificantDigits="1" redcap:Variable="echo_ra_area" redcap:FieldType="text" redcap:TextValidationType="float" redcap:FieldNote="cm2" redcap:FieldAnnotation="L80075-5">
 		<Question><TranslatedText>Right atrial area
 </TranslatedText></Question>
@@ -1174,6 +1229,9 @@ End diastolic area</TranslatedText><redcap:FormattedTranslatedText>&lt;div class
 	<ItemDef OID="ecg_date" Name="ecg_date" DataType="date" Length="999" redcap:Variable="ecg_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
 		<Question><TranslatedText>Date of electrocardiography</TranslatedText></Question>
 	</ItemDef>
+	<ItemDef OID="ecg_date_dxm" Name="ecg_date_dxm" DataType="float" Length="999" redcap:Variable="ecg_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[ecg_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>ECG months after diagnosis</TranslatedText></Question>
+	</ItemDef>
 	<ItemDef OID="ecg_sinusrythmnormal" Name="ecg_sinusrythmnormal" DataType="boolean" Length="1" redcap:Variable="ecg_sinusrythmnormal" redcap:FieldType="yesno" redcap:SectionHeader="Heart rhythm" redcap:FieldAnnotation="S64730000">
 		<Question><TranslatedText>Sinus rythm normal
 </TranslatedText></Question>
@@ -1219,6 +1277,9 @@ Right bundle branch block</TranslatedText><redcap:FormattedTranslatedText>&lt;di
 	</ItemDef>
 	<ItemDef OID="cpet_date" Name="cpet_date" DataType="date" Length="999" redcap:Variable="cpet_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
 		<Question><TranslatedText>Date of spiroergometry </TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="cpet_date_dxm" Name="cpet_date_dxm" DataType="float" Length="999" redcap:Variable="cpet_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[cpet_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>CPET months after diagnosis</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="cpet_eqco2" Name="cpet_eqco2" DataType="float" Length="999" SignificantDigits="1" redcap:Variable="cpet_eqco2" redcap:FieldType="text" redcap:TextValidationType="float" redcap:FieldNote="ratio" redcap:FieldAnnotation="L94126-0">
 		<Question><TranslatedText>min EQCO2
@@ -1280,6 +1341,9 @@ maximum oxygen consumption/kg</TranslatedText><redcap:FormattedTranslatedText>&l
 	</ItemDef>
 	<ItemDef OID="smwt_date" Name="smwt_date" DataType="date" Length="999" redcap:Variable="smwt_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
 		<Question><TranslatedText>Date of 6 minute walk test</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="smwt_date_dxm" Name="smwt_date_dxm" DataType="float" Length="999" redcap:Variable="smwt_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[smwt_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>6MWT months after diagnosis</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="smwt_abort" Name="smwt_abort" DataType="boolean" Length="1" redcap:Variable="smwt_abort" redcap:FieldType="yesno">
 		<Question><TranslatedText>Exercise prematurely interrupted</TranslatedText><redcap:FormattedTranslatedText>&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;Exercise prematurely interrupted&lt;/p&gt;&lt;/div&gt;</redcap:FormattedTranslatedText></Question>
@@ -1344,6 +1408,9 @@ maximum oxygen consumption/kg</TranslatedText><redcap:FormattedTranslatedText>&l
 		<Question><TranslatedText>Date of blood collection
 </TranslatedText></Question>
 	</ItemDef>
+	<ItemDef OID="bga_date_dxm" Name="bga_date_dxm" DataType="float" Length="999" redcap:Variable="bga_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[bga_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>BGA months after diagnosis</TranslatedText></Question>
+	</ItemDef>
 	<ItemDef OID="bga_pao2" Name="bga_pao2" DataType="float" Length="999" SignificantDigits="1" redcap:Variable="bga_pao2" redcap:FieldType="text" redcap:TextValidationType="float" redcap:FieldNote="mm[Hg]" redcap:FieldAnnotation="L2703-7">
 		<Question><TranslatedText>paO2
 Oxygen in arterial blood</TranslatedText><redcap:FormattedTranslatedText>&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;paO2&lt;br /&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;Oxygen in arterial blood&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;</redcap:FormattedTranslatedText></Question>
@@ -1365,6 +1432,9 @@ Carbon dioxide in arterial blood</TranslatedText><redcap:FormattedTranslatedText
 	</ItemDef>
 	<ItemDef OID="lab_date" Name="lab_date" DataType="date" Length="999" redcap:Variable="lab_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
 		<Question><TranslatedText>Date of blood collection</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="lab_date_dxm" Name="lab_date_dxm" DataType="float" Length="999" redcap:Variable="lab_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[lab_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Lab months after diagnosis</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="lab_bnp" Name="lab_bnp" DataType="float" Length="999" SignificantDigits="1" redcap:Variable="lab_bnp" redcap:FieldType="text" redcap:TextValidationType="float" redcap:FieldNote="pg/ml" redcap:FieldAnnotation="L30934-4">
 		<Question><TranslatedText>BNP
@@ -1435,6 +1505,9 @@ Gamma glutamyl transferase</TranslatedText><redcap:FormattedTranslatedText>&lt;d
 	<ItemDef OID="pft_date" Name="pft_date" DataType="date" Length="999" redcap:Variable="pft_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
 		<Question><TranslatedText>Date performed</TranslatedText></Question>
 	</ItemDef>
+	<ItemDef OID="pft_date_dxm" Name="pft_date_dxm" DataType="float" Length="999" redcap:Variable="pft_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[pft_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>PFT months after diagnosis</TranslatedText></Question>
+	</ItemDef>
 	<ItemDef OID="pft_fev1" Name="pft_fev1" DataType="float" Length="999" SignificantDigits="1" redcap:Variable="pft_fev1" redcap:FieldType="text" redcap:TextValidationType="float" redcap:FieldNote="L" redcap:FieldAnnotation="L:20150-9">
 		<Question><TranslatedText>FEV1
 </TranslatedText></Question>
@@ -1485,6 +1558,9 @@ Alveolar volume</TranslatedText><redcap:FormattedTranslatedText>&lt;div class=&q
 	<ItemDef OID="bm_date" Name="bm_date" DataType="date" Length="999" redcap:Variable="bm_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
 		<Question><TranslatedText>Date specimen was collected</TranslatedText></Question>
 	</ItemDef>
+	<ItemDef OID="bm_date_dxm" Name="bm_date_dxm" DataType="float" Length="999" redcap:Variable="bm_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[bm_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Biomaterial months after diagnosis</TranslatedText></Question>
+	</ItemDef>
 	<ItemDef OID="bm_specimen___serum" Name="bm_specimen___serum" DataType="boolean" Length="1" redcap:Variable="bm_specimen" redcap:FieldType="checkbox" redcap:SectionHeader="Specimen">
 		<Question><TranslatedText>Specimen type</TranslatedText></Question>
 		<CodeListRef CodeListOID="bm_specimen___serum.choices"/>
@@ -1505,8 +1581,11 @@ Alveolar volume</TranslatedText><redcap:FormattedTranslatedText>&lt;div class=&q
 		<Question><TranslatedText>Complete?</TranslatedText></Question>
 		<CodeListRef CodeListOID="biomaterial_complete.choices"/>
 	</ItemDef>
-	<ItemDef OID="imag_date" Name="imag_date" DataType="date" Length="999" redcap:Variable="imag_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:SectionHeader="&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;For Echocardiography / Doppler, see separate form &#039;Doppler&#039; !&lt;/p&gt;&lt;/div&gt;" redcap:RequiredField="y">
+	<ItemDef OID="img_date" Name="img_date" DataType="date" Length="999" redcap:Variable="img_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:SectionHeader="&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;For Echocardiography / Doppler, see separate form &#039;Doppler&#039; !&lt;/p&gt;&lt;/div&gt;" redcap:RequiredField="y">
 		<Question><TranslatedText>Date imaging was performed</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="img_date_dxm" Name="img_date_dxm" DataType="float" Length="999" redcap:Variable="img_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[img_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Imaging months after diagnosis</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="chestct_done" Name="chestct_done" DataType="boolean" Length="1" redcap:Variable="chestct_done" redcap:FieldType="yesno">
 		<Question><TranslatedText>Chest CT done?</TranslatedText></Question>
@@ -1577,6 +1656,12 @@ Left ventricular ejection fraction</TranslatedText><redcap:FormattedTranslatedTe
 	<ItemDef OID="ph_drug_stop" Name="ph_drug_stop" DataType="date" Length="999" redcap:Variable="ph_drug_stop" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:FieldNote="(leave empty if drug still in use)" redcap:FieldAnnotation="S:182840001">
 		<Question><TranslatedText>Stop drug treatment</TranslatedText></Question>
 	</ItemDef>
+	<ItemDef OID="ph_drug_start_dxm" Name="ph_drug_start_dxm" DataType="float" Length="999" redcap:Variable="ph_drug_start_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[ph_drug_start],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Treatment start months after dx</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="ph_drug_stop_dxm" Name="ph_drug_stop_dxm" DataType="float" Length="999" redcap:Variable="ph_drug_stop_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[ph_drug_stop],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>End treatment months after dx</TranslatedText></Question>
+	</ItemDef>
 	<ItemDef OID="ph_drug_subst" Name="ph_drug_subst" DataType="text" Length="13" redcap:Variable="ph_drug_subst" redcap:FieldType="radio" redcap:SectionHeader="&lt;div class=&quot;rich-text-field-label&quot;&gt;&lt;p&gt;PH Specific Drug Therapy&lt;br /&gt;(please fill separate form for each medication)&lt;/p&gt;&lt;/div&gt;" redcap:RequiredField="y">
 		<Question><TranslatedText>Medication substance</TranslatedText></Question>
 		<CodeListRef CodeListOID="ph_drug_subst.choices"/>
@@ -1595,11 +1680,17 @@ Left ventricular ejection fraction</TranslatedText><redcap:FormattedTranslatedTe
 		<Question><TranslatedText>Complete?</TranslatedText></Question>
 		<CodeListRef CodeListOID="medication_complete.choices"/>
 	</ItemDef>
-	<ItemDef OID="act_drug_start" Name="act_drug_start" DataType="date" Length="999" redcap:Variable="act_drug_start" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
+	<ItemDef OID="oth_drug_start" Name="oth_drug_start" DataType="date" Length="999" redcap:Variable="oth_drug_start" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
 		<Question><TranslatedText>Start of drug prescription</TranslatedText></Question>
 	</ItemDef>
-	<ItemDef OID="act_drug_end" Name="act_drug_end" DataType="date" Length="999" redcap:Variable="act_drug_end" redcap:FieldType="text" redcap:TextValidationType="date_ymd">
+	<ItemDef OID="oth_drug_stop" Name="oth_drug_stop" DataType="date" Length="999" redcap:Variable="oth_drug_stop" redcap:FieldType="text" redcap:TextValidationType="date_ymd">
 		<Question><TranslatedText>End of drug prescription</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="oth_drug_start_dxm" Name="oth_drug_start_dxm" DataType="float" Length="999" redcap:Variable="oth_drug_start_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[oth_drug_start],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Treatment start months after dx</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="oth_drug_stop_dxm" Name="oth_drug_stop_dxm" DataType="float" Length="999" redcap:Variable="oth_drug_stop_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[oth_drug_stop],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Treatment stop months after dx</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="act_drug" Name="act_drug" DataType="text" Length="7" redcap:Variable="act_drug" redcap:FieldType="radio" redcap:SectionHeader="Type of anticoagulation" redcap:RequiredField="y">
 		<Question><TranslatedText>Medication</TranslatedText></Question>
@@ -1614,6 +1705,9 @@ Left ventricular ejection fraction</TranslatedText><redcap:FormattedTranslatedTe
 	</ItemDef>
 	<ItemDef OID="emph10_date" Name="emph10_date" DataType="date" Length="999" redcap:Variable="emph10_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
 		<Question><TranslatedText>Date questionnaire was filled</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="emph10_date_dxm" Name="emph10_date_dxm" DataType="float" Length="999" redcap:Variable="emph10_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[emph10_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Months after diagnosis</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="emph10_q1" Name="emph10_q1" DataType="float" Length="999" SignificantDigits="1" redcap:Variable="emph10_q1" redcap:FieldType="text" redcap:TextValidationType="float" redcap:FieldNote="0 - 5" redcap:CustomAlignment="RH">
 		<Question><TranslatedText>Question 1
@@ -1760,6 +1854,9 @@ Left ventricular ejection fraction</TranslatedText><redcap:FormattedTranslatedTe
 	<ItemDef OID="ga_date" Name="ga_date" DataType="date" Length="999" redcap:Variable="ga_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
 		<Question><TranslatedText>Date genetic analysis was performed</TranslatedText></Question>
 	</ItemDef>
+	<ItemDef OID="ga_date_dxm" Name="ga_date_dxm" DataType="float" Length="999" redcap:Variable="ga_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[ga_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Analysis months after diagnosis</TranslatedText></Question>
+	</ItemDef>
 	<ItemDef OID="ga_bmpr2_bmpr2" Name="ga_bmpr2_bmpr2" DataType="text" Length="1" redcap:Variable="ga_bmpr2_bmpr2" redcap:FieldType="radio" redcap:SectionHeader="Mutation status">
 		<Question><TranslatedText>BMPR2 result</TranslatedText></Question>
 		<CodeListRef CodeListOID="ga_bmpr2_bmpr2.choices"/>
@@ -1826,6 +1923,9 @@ Left ventricular ejection fraction</TranslatedText><redcap:FormattedTranslatedTe
 	</ItemDef>
 	<ItemDef OID="chdiag_date" Name="chdiag_date" DataType="date" Length="999" redcap:Variable="chdiag_date" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:RequiredField="y">
 		<Question><TranslatedText>Date of diagnosis revision/change</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="chdiag_date_dxm" Name="chdiag_date_dxm" DataType="float" Length="999" redcap:Variable="chdiag_date_dxm" redcap:FieldType="calc" redcap:Calculation="rounddown(datediff([ph_diag_date],[chdiag_date],&quot;M&quot;,true),2)" redcap:FieldAnnotation="@HIDDEN">
+		<Question><TranslatedText>Change months after initial dx</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="chdiag_old_nice18" Name="chdiag_old_nice18" DataType="text" Length="5" redcap:Variable="chdiag_old_nice18" redcap:FieldType="select" redcap:RequiredField="y">
 		<Question><TranslatedText>Obsolete/revised diagnosis
@@ -2202,11 +2302,11 @@ Left ventricular ejection fraction</TranslatedText><redcap:FormattedTranslatedTe
 		<CodeListItem CodedValue="1"><Decode><TranslatedText>Unverified</TranslatedText></Decode></CodeListItem>
 		<CodeListItem CodedValue="2"><Decode><TranslatedText>Complete</TranslatedText></Decode></CodeListItem>
 	</CodeList>
-	<CodeList OID="rhc_comethod___fick.choices" Name="rhc_comethod___fick" DataType="boolean" redcap:Variable="rhc_comethod" redcap:CheckboxChoices="fick, Fick | td, Thermodilution">
+	<CodeList OID="rhc_comethod___fick.choices" Name="rhc_comethod___fick" DataType="boolean" redcap:Variable="rhc_comethod" redcap:CheckboxChoices="fick, Fick|td, Thermodilution">
 		<CodeListItem CodedValue="1"><Decode><TranslatedText>Checked</TranslatedText></Decode></CodeListItem>
 		<CodeListItem CodedValue="0"><Decode><TranslatedText>Unchecked</TranslatedText></Decode></CodeListItem>
 	</CodeList>
-	<CodeList OID="rhc_comethod___td.choices" Name="rhc_comethod___td" DataType="boolean" redcap:Variable="rhc_comethod" redcap:CheckboxChoices="fick, Fick | td, Thermodilution">
+	<CodeList OID="rhc_comethod___td.choices" Name="rhc_comethod___td" DataType="boolean" redcap:Variable="rhc_comethod" redcap:CheckboxChoices="fick, Fick|td, Thermodilution">
 		<CodeListItem CodedValue="1"><Decode><TranslatedText>Checked</TranslatedText></Decode></CodeListItem>
 		<CodeListItem CodedValue="0"><Decode><TranslatedText>Unchecked</TranslatedText></Decode></CodeListItem>
 	</CodeList>
@@ -2316,8 +2416,8 @@ Left ventricular ejection fraction</TranslatedText><redcap:FormattedTranslatedTe
 		<CodeListItem CodedValue="0"><Decode><TranslatedText>No</TranslatedText></Decode></CodeListItem>
 	</CodeList>
 	<CodeList OID="smwt_distance_unit.choices" Name="smwt_distance_unit" DataType="text" redcap:Variable="smwt_distance_unit">
-		<CodeListItem CodedValue="m"><Decode><TranslatedText>m/6min</TranslatedText></Decode></CodeListItem>
-		<CodeListItem CodedValue="ft"><Decode><TranslatedText>ft/6min</TranslatedText></Decode></CodeListItem>
+		<CodeListItem CodedValue="m"><Decode><TranslatedText>m</TranslatedText></Decode></CodeListItem>
+		<CodeListItem CodedValue="ft"><Decode><TranslatedText>ft</TranslatedText></Decode></CodeListItem>
 	</CodeList>
 	<CodeList OID="smwt_oxygen_used.choices" Name="smwt_oxygen_used" DataType="boolean" redcap:Variable="smwt_oxygen_used">
 		<CodeListItem CodedValue="1"><Decode><TranslatedText>Yes</TranslatedText></Decode></CodeListItem>
@@ -2347,19 +2447,19 @@ Left ventricular ejection fraction</TranslatedText><redcap:FormattedTranslatedTe
 		<CodeListItem CodedValue="1"><Decode><TranslatedText>Unverified</TranslatedText></Decode></CodeListItem>
 		<CodeListItem CodedValue="2"><Decode><TranslatedText>Complete</TranslatedText></Decode></CodeListItem>
 	</CodeList>
-	<CodeList OID="bm_specimen___serum.choices" Name="bm_specimen___serum" DataType="boolean" redcap:Variable="bm_specimen" redcap:CheckboxChoices="serum, Serum | plasma, Plasma | wholeblood, Whole blood | urine, Urine">
+	<CodeList OID="bm_specimen___serum.choices" Name="bm_specimen___serum" DataType="boolean" redcap:Variable="bm_specimen" redcap:CheckboxChoices="serum, Serum|plasma, Plasma|wholeblood, Whole blood|urine, Urine">
 		<CodeListItem CodedValue="1"><Decode><TranslatedText>Checked</TranslatedText></Decode></CodeListItem>
 		<CodeListItem CodedValue="0"><Decode><TranslatedText>Unchecked</TranslatedText></Decode></CodeListItem>
 	</CodeList>
-	<CodeList OID="bm_specimen___plasma.choices" Name="bm_specimen___plasma" DataType="boolean" redcap:Variable="bm_specimen" redcap:CheckboxChoices="serum, Serum | plasma, Plasma | wholeblood, Whole blood | urine, Urine">
+	<CodeList OID="bm_specimen___plasma.choices" Name="bm_specimen___plasma" DataType="boolean" redcap:Variable="bm_specimen" redcap:CheckboxChoices="serum, Serum|plasma, Plasma|wholeblood, Whole blood|urine, Urine">
 		<CodeListItem CodedValue="1"><Decode><TranslatedText>Checked</TranslatedText></Decode></CodeListItem>
 		<CodeListItem CodedValue="0"><Decode><TranslatedText>Unchecked</TranslatedText></Decode></CodeListItem>
 	</CodeList>
-	<CodeList OID="bm_specimen___wholeblood.choices" Name="bm_specimen___wholeblood" DataType="boolean" redcap:Variable="bm_specimen" redcap:CheckboxChoices="serum, Serum | plasma, Plasma | wholeblood, Whole blood | urine, Urine">
+	<CodeList OID="bm_specimen___wholeblood.choices" Name="bm_specimen___wholeblood" DataType="boolean" redcap:Variable="bm_specimen" redcap:CheckboxChoices="serum, Serum|plasma, Plasma|wholeblood, Whole blood|urine, Urine">
 		<CodeListItem CodedValue="1"><Decode><TranslatedText>Checked</TranslatedText></Decode></CodeListItem>
 		<CodeListItem CodedValue="0"><Decode><TranslatedText>Unchecked</TranslatedText></Decode></CodeListItem>
 	</CodeList>
-	<CodeList OID="bm_specimen___urine.choices" Name="bm_specimen___urine" DataType="boolean" redcap:Variable="bm_specimen" redcap:CheckboxChoices="serum, Serum | plasma, Plasma | wholeblood, Whole blood | urine, Urine">
+	<CodeList OID="bm_specimen___urine.choices" Name="bm_specimen___urine" DataType="boolean" redcap:Variable="bm_specimen" redcap:CheckboxChoices="serum, Serum|plasma, Plasma|wholeblood, Whole blood|urine, Urine">
 		<CodeListItem CodedValue="1"><Decode><TranslatedText>Checked</TranslatedText></Decode></CodeListItem>
 		<CodeListItem CodedValue="0"><Decode><TranslatedText>Unchecked</TranslatedText></Decode></CodeListItem>
 	</CodeList>
