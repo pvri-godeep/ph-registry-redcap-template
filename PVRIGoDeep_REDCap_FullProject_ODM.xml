@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<ODM xmlns="http://www.cdisc.org/ns/odm/v1.3" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:redcap="https://projectredcap.org" xsi:schemaLocation="http://www.cdisc.org/ns/odm/v1.3 schema/odm/ODM1-3-1.xsd" ODMVersion="1.3.1" FileOID="000-00-0000" FileType="Snapshot" Description="Test 2022-01-31" AsOfDateTime="2022-02-28T23:29:11" CreationDateTime="2022-02-28T23:29:11" SourceSystem="REDCap" SourceSystemVersion="10.9.0">
-<Study OID="Project.Test20220131">
+<ODM xmlns="http://www.cdisc.org/ns/odm/v1.3" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:redcap="https://projectredcap.org" xsi:schemaLocation="http://www.cdisc.org/ns/odm/v1.3 schema/odm/ODM1-3-1.xsd" ODMVersion="1.3.1" FileOID="000-00-0000" FileType="Snapshot" Description="PH Registry Template v1.1.0" AsOfDateTime="2022-03-01T03:27:55" CreationDateTime="2022-03-01T03:27:55" SourceSystem="REDCap" SourceSystemVersion="10.9.0">
+<Study OID="Project.PHRegistryTemplateV110">
 <GlobalVariables>
 	<StudyName>PH Registry Template v1.1.0</StudyName>
 	<StudyDescription>This file contains the metadata, events, and data for REDCap project "PH Registry Template v1.1.0".</StudyDescription>
@@ -39,7 +39,7 @@
 		<redcap:UserRoles role_name="test user" lock_record="0" lock_record_multiform="0" lock_record_customize="0" data_export_tool="1" data_import_tool="0" data_comparison_tool="0" data_logging="0" file_repository="0" double_data="0" user_rights="0" data_access_groups="0" graphical="1" reports="1" design="0" calendar="0" data_entry="[biometric_data,1][diagnosis_ph,1][schistosomiasis,1][visit,1][rhc,1][doppler,1][ecg,1][cpet,1][six_mwt,1][bga,1][lab,1][pft,1][biomaterial,1][imaging,1][medication,1][anticoagulation,1][qol_emphasis10,1][genetic_analysis,1][change_in_diagnosis,1]" api_export="0" api_import="0" mobile_app="0" mobile_app_download_data="0" record_create="1" record_rename="1" record_delete="0" dts="0" participants="1" data_quality_design="0" data_quality_execute="0" data_quality_resolution="1" random_setup="0" random_dashboard="0" random_perform="0" realtime_webservice_mapping="0" realtime_webservice_adjudicate="0" external_module_config=""/>
 	</redcap:UserRolesGroup>
 </GlobalVariables>
-<MetaDataVersion OID="Metadata.Test20220131_2022-02-28_2329" Name="Test 2022-01-31" redcap:RecordIdField="recordid">
+<MetaDataVersion OID="Metadata.PHRegistryTemplateV110_2022-03-01_0327" Name="PH Registry Template v1.1.0" redcap:RecordIdField="recordid">
 	<FormDef OID="Form.biometric_data" Name="Biometric Data" Repeating="No" redcap:FormName="biometric_data">
 		<ItemGroupRef ItemGroupOID="biometric_data.recordid" Mandatory="No"/>
 		<ItemGroupRef ItemGroupOID="biometric_data.dem_famhisto" Mandatory="No"/>
@@ -189,6 +189,7 @@
 	<ItemGroupDef OID="diagnosis_ph.ph_diag_date" Name="Diagnosis PH" Repeating="No">
 		<ItemRef ItemOID="ph_diag_date" Mandatory="Yes" redcap:Variable="ph_diag_date"/>
 		<ItemRef ItemOID="ph_diag_decade" Mandatory="No" redcap:Variable="ph_diag_decade"/>
+		<ItemRef ItemOID="ph_ageatdx" Mandatory="No" redcap:Variable="ph_ageatdx"/>
 		<ItemRef ItemOID="ph_onset" Mandatory="No" redcap:Variable="ph_onset"/>
 		<ItemRef ItemOID="ph_onset_dxm" Mandatory="No" redcap:Variable="ph_onset_dxm"/>
 	</ItemGroupDef>
@@ -714,6 +715,9 @@ L81954-0">
 	</ItemDef>
 	<ItemDef OID="ph_diag_decade" Name="ph_diag_decade" DataType="float" Length="999" redcap:Variable="ph_diag_decade" redcap:FieldType="calc" redcap:Calculation="concat(left([ph_diag_date],3),&#039;0&#039;)" redcap:FieldAnnotation="@HIDDEN">
 		<Question><TranslatedText>PH diagnosis decade</TranslatedText></Question>
+	</ItemDef>
+	<ItemDef OID="ph_ageatdx" Name="ph_ageatdx" DataType="float" Length="999" redcap:Variable="ph_ageatdx" redcap:FieldType="calc" redcap:FieldNote="age in years" redcap:Calculation="rounddown(datediff([dem_birthdate],[ph_diag_date],&quot;y&quot;,true))">
+		<Question><TranslatedText>Age at diagnosis</TranslatedText></Question>
 	</ItemDef>
 	<ItemDef OID="ph_onset" Name="ph_onset" DataType="date" Length="999" redcap:Variable="ph_onset" redcap:FieldType="text" redcap:TextValidationType="date_ymd" redcap:FieldNote="self-reported, if available" redcap:FieldAnnotation="@HIDEBUTTON
 L76425-8">

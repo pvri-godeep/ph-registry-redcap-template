@@ -20,6 +20,7 @@ dem_famhisto,biometric_data,"Family history ",dropdown,"Indication of PH in fami
 dem_famtree,biometric_data,,yesno,"Familiy tree available ?",,,,,,,"[dem_famhisto] = 'ph_history'",,,,,,
 ph_diag_date,diagnosis_ph,,text,"Date of PH diagnosis",,"date of earliest PH diagnosis confirmed via RHC",date_ymd,,,,,y,,,,,
 ph_diag_decade,diagnosis_ph,,calc,"PH diagnosis decade","concat(left([ph_diag_date],3),'0')",,,,,,,,,,,," @HIDDEN"
+ph_ageatdx,diagnosis_ph,,calc,"Age at diagnosis","rounddown(datediff([dem_birthdate],[ph_diag_date],""y"",true))","age in years",,,,,,,,,,,
 ph_onset,diagnosis_ph,,text,"Onset of PH (self-reported)",,"self-reported, if available",date_ymd,,,,,,,,,," @HIDEBUTTON
 L76425-8"
 ph_onset_dxm,diagnosis_ph,,calc,"PH onset number of months relative to diagnosis","rounddown(datediff([ph_diag_date],[ph_onset],""M"",true),2)",,,,,,,,,,,," @HIDDEN"
@@ -189,7 +190,7 @@ smwt_date_dxm,six_mwt,,calc,"6MWT months after diagnosis","rounddown(datediff([p
 smwt_abort,six_mwt,,yesno,"<div class=""rich-text-field-label""><p>Exercise prematurely interrupted</p></div>",,,,,,,,,,,,,
 smwt_abort_mins,six_mwt,,text,"Minutes walked before interruption",,min,integer,0,,,"[smwt_abort] = '1'",,,,,,
 smwt_distance,six_mwt,,text,"Distance walked",,[smwt_distance_unit],number,,,,,,,,,,L64098-7
-smwt_distance_unit,six_mwt,,dropdown,"Distance unit","m, m | ft, ft",,,,,,,y,,,,," @DEFAULT='m' @HIDDEN"
+smwt_distance_unit,six_mwt,,dropdown,"Distance unit","m, m|ft, ft",,,,,,,y,,,,," @DEFAULT='m' @HIDDEN"
 smwt_oxygen_used,six_mwt,,yesno,"Was supplemental oxygen used?
 ",,,,,,,,,,,,,
 smwt_oxygen_flow,six_mwt,,text,"Supplemental oxygen flow rate
