@@ -1,6 +1,16 @@
 # ph-registry-redcap-template
 Template for a Pulmonary Hypertension Patient Registry in REDCap 
 
+
+# License
+
+The material in this repository are provided under the terms
+of the Creative Commons Attribution (CC-BY) license. This 
+means you are free to to use the materials for any purpose
+as long as you credit the original authors/work.
+For more information see https://creativecommons.org/licenses/by/4.0/
+
+
 # Changelog
 
 ## Changes v1.1.0 to v1.1.2
@@ -19,7 +29,7 @@ Template for a Pulmonary Hypertension Patient Registry in REDCap
 ## Changes v0.11 to v1.0.0
 
 - Medication: Fixed spelling in medication code
-- XXX some additional changes
+- Improvements in layout and label descriptions
 
 ## Changes v0.10 v0.11
 - Vasoractivity test added to diagnosis form
