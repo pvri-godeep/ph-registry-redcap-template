@@ -13,6 +13,10 @@ For more information see https://creativecommons.org/licenses/by/4.0/
 
 # Changelog
 
+## Planned changes for 1.2.x
+- Abbreviate code values for medication route of administration. subcutaneous -> sc, etc.
+- Rename `recordid` to match latest REDCap version
+
 ## Changes v1.1.0 to v1.1.2
 
 - New field for V/Q scan performed (y/n) in section imaging
