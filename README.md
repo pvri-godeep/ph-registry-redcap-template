@@ -13,6 +13,11 @@ For more information see https://creativecommons.org/licenses/by/4.0/
 
 # Changelog
 
+## Changes v2.0.1
+
+
+- Fixed a typo in <CodeListItem>: "modetare" → "moderate" in the relevant code list.
+
 ## Changes v2.0.0
 
 
